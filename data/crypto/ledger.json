@@ -4330,6 +4330,10 @@
       {
         "date": "2026-12-01T12:04Z",
         "nav": 100000
+      },
+      {
+        "date": "2026-12-01",
+        "nav": 100000
       }
     ],
     "pending_orders": [],
@@ -5059,6 +5063,11 @@
       },
       {
         "date": "2026-11-30",
+        "raw": null,
+        "reason": "unparseable response: Error code: 404 - Claude 3 Haiku was deprecated on Sep 10, 2026. We recommend migrating to Claude Haiku 4.5 (openrouter.ai/anthropic/claude-haiku-4.5)."
+      },
+      {
+        "date": "2026-12-01",
         "raw": null,
         "reason": "unparseable response: Error code: 404 - Claude 3 Haiku was deprecated on Sep 10, 2026. We recommend migrating to Claude Haiku 4.5 (openrouter.ai/anthropic/claude-haiku-4.5)."
       },
@@ -9140,7 +9149,7 @@
     ]
   },
   "deepseek": {
-    "cash": -80000.0,
+    "cash": 75000.0,
     "liquidations": 16,
     "nav_history": [
       {
@@ -13506,34 +13515,21 @@
       {
         "date": "2026-12-01T12:04Z",
         "nav": 103577.61381279319
+      },
+      {
+        "date": "2026-12-01",
+        "nav": 99954.78934389346
       }
     ],
     "pending_orders": [
       {
         "action": "buy",
         "ticker": "DOGE-USD",
-        "weight_pct": 25.0
-      },
-      {
-        "action": "sell",
-        "ticker": "ETH-USD",
-        "weight_pct": 100.0
-      },
-      {
-        "action": "sell",
-        "ticker": "SOL-USD",
-        "weight_pct": 100.0
-      },
-      {
-        "action": "sell",
-        "ticker": "XRP-USD",
-        "weight_pct": 100.0
+        "weight_pct": 150.0
       }
     ],
     "positions": {
-      "ETH-USD": 48.09859507420949,
-      "SOL-USD": 827.935844320706,
-      "XRP-USD": 42458.7412171522
+      "DOGE-USD": 421818.60512389743
     },
     "rejected": [
       {
@@ -19262,11 +19258,47 @@
         "shares": 42458.7412171522,
         "status": "filled",
         "ticker": "XRP-USD"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-01",
+        "fee": 0.0,
+        "price": 0.059267181903123856,
+        "shares": 421818.60512389743,
+        "status": "filled",
+        "ticker": "DOGE-USD"
+      },
+      {
+        "action": "sell",
+        "date": "2026-12-01",
+        "fee": 0.0,
+        "price": 1663.250244140625,
+        "shares": 48.09859507420949,
+        "status": "filled",
+        "ticker": "ETH-USD"
+      },
+      {
+        "action": "sell",
+        "date": "2026-12-01",
+        "fee": 0.0,
+        "price": 72.4693832397461,
+        "shares": 827.935844320706,
+        "status": "filled",
+        "ticker": "SOL-USD"
+      },
+      {
+        "action": "sell",
+        "date": "2026-12-01",
+        "fee": 0.0,
+        "price": 0.9420910477638245,
+        "shares": 42458.7412171522,
+        "status": "filled",
+        "ticker": "XRP-USD"
       }
     ]
   },
   "gemini": {
-    "cash": -35582.218382811945,
+    "cash": -136872.69859053916,
     "liquidations": 13,
     "nav_history": [
       {
@@ -23620,13 +23652,17 @@
       {
         "date": "2026-12-01T12:04Z",
         "nav": 103858.08525467599
+      },
+      {
+        "date": "2026-12-01",
+        "nav": 104481.22005923124
       }
     ],
     "pending_orders": [
       {
         "action": "buy",
         "ticker": "BTC-USD",
-        "weight_pct": 30.0
+        "weight_pct": 35.0
       },
       {
         "action": "buy",
@@ -23636,25 +23672,25 @@
       {
         "action": "buy",
         "ticker": "SOL-USD",
-        "weight_pct": 20.0
-      },
-      {
-        "action": "buy",
-        "ticker": "XRP-USD",
         "weight_pct": 15.0
       },
       {
         "action": "buy",
+        "ticker": "XRP-USD",
+        "weight_pct": 10.0
+      },
+      {
+        "action": "sell",
         "ticker": "DOGE-USD",
         "weight_pct": 10.0
       }
     ],
     "positions": {
-      "BTC-USD": 0.08119359928379039,
-      "DOGE-USD": 181648.54094591708,
-      "ETH-USD": 33.4653295894789,
-      "SOL-USD": 419.3100962621719,
-      "XRP-USD": 37389.28414649901
+      "BTC-USD": 0.5915415902015373,
+      "DOGE-USD": 352553.37724013004,
+      "ETH-USD": 48.69011019067797,
+      "SOL-USD": 698.8501604369533,
+      "XRP-USD": 53516.78272237764
     },
     "rejected": [
       {
@@ -33836,6 +33872,51 @@
         "shares": 256357.25444131944,
         "status": "filled",
         "ticker": "DOGE-USD"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-01",
+        "fee": 0.0,
+        "price": 59542.0078125,
+        "shares": 0.5103479909177469,
+        "status": "filled",
+        "ticker": "BTC-USD"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-01",
+        "fee": 0.0,
+        "price": 1663.250244140625,
+        "shares": 15.224780601199072,
+        "status": "filled",
+        "ticker": "ETH-USD"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-01",
+        "fee": 0.0,
+        "price": 72.4693832397461,
+        "shares": 279.5400641747814,
+        "status": "filled",
+        "ticker": "SOL-USD"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-01",
+        "fee": 0.0,
+        "price": 0.9420910477638245,
+        "shares": 16127.498575878632,
+        "status": "filled",
+        "ticker": "XRP-USD"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-01",
+        "fee": 0.0,
+        "price": 0.059267181903123856,
+        "shares": 170904.83629421296,
+        "status": "filled",
+        "ticker": "DOGE-USD"
       }
     ]
   },
@@ -38154,6 +38235,10 @@
       {
         "date": "2026-12-01T12:04Z",
         "nav": 100000
+      },
+      {
+        "date": "2026-12-01",
+        "nav": 100000
       }
     ],
     "pending_orders": [],
@@ -39437,6 +39522,11 @@
       },
       {
         "date": "2026-11-30",
+        "raw": null,
+        "reason": "unparseable response: Error code: 404 - This model is unavailable for free. The paid version is available now - use this slug instead: openai/gpt-oss-20b"
+      },
+      {
+        "date": "2026-12-01",
         "raw": null,
         "reason": "unparseable response: Error code: 404 - This model is unavailable for free. The paid version is available now - use this slug instead: openai/gpt-oss-20b"
       },
@@ -40908,7 +40998,7 @@
     ]
   },
   "llama": {
-    "cash": -168886.21162872162,
+    "cash": -189490.71250959748,
     "liquidations": 8,
     "nav_history": [
       {
@@ -45242,35 +45332,18 @@
       {
         "date": "2026-12-01T12:04Z",
         "nav": 107960.40498349309
+      },
+      {
+        "date": "2026-12-01",
+        "nav": 106711.7221579735
       }
     ],
-    "pending_orders": [
-      {
-        "action": "sell",
-        "ticker": "BTC-USD",
-        "weight_pct": 20.0
-      },
-      {
-        "action": "sell",
-        "ticker": "DOGE-USD",
-        "weight_pct": 20.0
-      },
-      {
-        "action": "buy",
-        "ticker": "SOL-USD",
-        "weight_pct": 30.0
-      },
-      {
-        "action": "buy",
-        "ticker": "ETH-USD",
-        "weight_pct": 30.0
-      }
-    ],
+    "pending_orders": [],
     "positions": {
-      "BTC-USD": 1.5982239341532625,
-      "DOGE-USD": 1138882.0879416363,
-      "ETH-USD": 31.780912661987994,
-      "SOL-USD": 778.1122030080431
+      "BTC-USD": 1.252174117597526,
+      "DOGE-USD": 791227.6151078294,
+      "ETH-USD": 50.363054122777505,
+      "SOL-USD": 1204.5923238484102
     },
     "rejected": [
       {
@@ -47179,6 +47252,51 @@
           "weight_pct": 0
         },
         "reason": "invalid sell weight_pct 0.0"
+      },
+      {
+        "date": "2026-12-01",
+        "raw": {
+          "action": "sell",
+          "ticker": "BTC-USD",
+          "weight_pct": -0.05
+        },
+        "reason": "invalid sell weight_pct -0.05"
+      },
+      {
+        "date": "2026-12-01",
+        "raw": {
+          "action": "sell",
+          "ticker": "ETH-USD",
+          "weight_pct": -0.05
+        },
+        "reason": "invalid sell weight_pct -0.05"
+      },
+      {
+        "date": "2026-12-01",
+        "raw": {
+          "action": "sell",
+          "ticker": "SOL-USD",
+          "weight_pct": -0.05
+        },
+        "reason": "invalid sell weight_pct -0.05"
+      },
+      {
+        "date": "2026-12-01",
+        "raw": {
+          "action": "sell",
+          "ticker": "XRP-USD",
+          "weight_pct": -0.05
+        },
+        "reason": "cannot short XRP-USD (long_only)"
+      },
+      {
+        "date": "2026-12-01",
+        "raw": {
+          "action": "sell",
+          "ticker": "DOGE-USD",
+          "weight_pct": -0.05
+        },
+        "reason": "invalid sell weight_pct -0.05"
       }
     ],
     "trades": [
@@ -54372,6 +54490,42 @@
         "shares": 0.08651245413893414,
         "status": "filled",
         "ticker": "BTC-USD"
+      },
+      {
+        "action": "sell",
+        "date": "2026-12-01",
+        "fee": 0.0,
+        "price": 59542.0078125,
+        "shares": 0.3460498165557365,
+        "status": "filled",
+        "ticker": "BTC-USD"
+      },
+      {
+        "action": "sell",
+        "date": "2026-12-01",
+        "fee": 0.0,
+        "price": 0.059267181903123856,
+        "shares": 347654.4728338068,
+        "status": "filled",
+        "ticker": "DOGE-USD"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-01",
+        "fee": 0.0,
+        "price": 72.4693832397461,
+        "shares": 426.4801208403671,
+        "status": "filled",
+        "ticker": "SOL-USD"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-01",
+        "fee": 0.0,
+        "price": 1663.250244140625,
+        "shares": 18.58214146078951,
+        "status": "filled",
+        "ticker": "ETH-USD"
       }
     ]
   },
@@ -58694,6 +58848,10 @@
       {
         "date": "2026-12-01T12:04Z",
         "nav": 100000
+      },
+      {
+        "date": "2026-12-01",
+        "nav": 100000
       }
     ],
     "pending_orders": [],
@@ -59682,6 +59840,11 @@
       },
       {
         "date": "2026-11-30",
+        "raw": null,
+        "reason": "unparseable response: Error code: 404 - qwen/qwen-2.5-7b-instruct is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models"
+      },
+      {
+        "date": "2026-12-01",
         "raw": null,
         "reason": "unparseable response: Error code: 404 - qwen/qwen-2.5-7b-instruct is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models"
       },
