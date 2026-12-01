@@ -24795,5 +24795,142 @@
     "nav": 100000,
     "commentary": "(no valid response today)",
     "orders": []
+  },
+  {
+    "date": "2026-12-01",
+    "trader": "gpt",
+    "nav": 112657.61879819556,
+    "commentary": "(no valid response today)",
+    "orders": []
+  },
+  {
+    "date": "2026-12-01",
+    "trader": "claude",
+    "nav": 100000,
+    "commentary": "(no valid response today)",
+    "orders": []
+  },
+  {
+    "date": "2026-12-01",
+    "trader": "deepseek",
+    "nav": 88356.24035043432,
+    "commentary": "Buying the fear in GOOGL, AVGO, INTC, ORCL, and TSLA after sharp drops or rebounds, and trimming recent losers NKE, QCOM, and KHC to fund these bets.",
+    "orders": [
+      {
+        "action": "buy",
+        "ticker": "GOOGL",
+        "weight_pct": 10
+      },
+      {
+        "action": "buy",
+        "ticker": "AVGO",
+        "weight_pct": 5
+      },
+      {
+        "action": "buy",
+        "ticker": "INTC",
+        "weight_pct": 5
+      },
+      {
+        "action": "buy",
+        "ticker": "ORCL",
+        "weight_pct": 5
+      },
+      {
+        "action": "buy",
+        "ticker": "TSLA",
+        "weight_pct": 5
+      },
+      {
+        "action": "sell",
+        "ticker": "NKE",
+        "weight_pct": 3
+      },
+      {
+        "action": "sell",
+        "ticker": "QCOM",
+        "weight_pct": 5
+      },
+      {
+        "action": "sell",
+        "ticker": "KHC",
+        "weight_pct": 3
+      }
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "trader": "llama",
+    "nav": 109523.42124447529,
+    "commentary": "Rotate into TMO and VZ after recent notable moves, reduce TSLA exposure.",
+    "orders": [
+      {
+        "action": "sell",
+        "ticker": "TSLA",
+        "weight_pct": 0.1
+      },
+      {
+        "action": "buy",
+        "ticker": "TMO",
+        "weight_pct": 0.05
+      },
+      {
+        "action": "buy",
+        "ticker": "VZ",
+        "weight_pct": 0.05
+      }
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "trader": "gemini",
+    "nav": 108446.88855717742,
+    "commentary": "Rebalancing towards recent strength and away from recent weakness, while maintaining diversification.",
+    "orders": [
+      {
+        "action": "sell",
+        "ticker": "INTC",
+        "weight_pct": 100.0
+      },
+      {
+        "action": "sell",
+        "ticker": "NKE",
+        "weight_pct": 100.0
+      },
+      {
+        "action": "buy",
+        "ticker": "GOOGL",
+        "weight_pct": 5.0
+      },
+      {
+        "action": "buy",
+        "ticker": "GOOG",
+        "weight_pct": 5.0
+      },
+      {
+        "action": "buy",
+        "ticker": "AVGO",
+        "weight_pct": 5.0
+      },
+      {
+        "action": "buy",
+        "ticker": "TSLA",
+        "weight_pct": 5.0
+      }
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "trader": "qwen",
+    "nav": 100000,
+    "commentary": "(no valid response today)",
+    "orders": []
+  },
+  {
+    "date": "2026-12-01",
+    "trader": "headline_arena",
+    "nav": 100000,
+    "commentary": "(no valid response today)",
+    "orders": []
   }
 ]
