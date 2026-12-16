@@ -434,6 +434,10 @@
       {
         "date": "2026-12-15",
         "nav": 100000
+      },
+      {
+        "date": "2026-12-16",
+        "nav": 100000
       }
     ],
     "pending_orders": [],
@@ -788,6 +792,11 @@
       },
       {
         "date": "2026-12-15",
+        "raw": null,
+        "reason": "unparseable response: Error code: 404 - Claude 3 Haiku was deprecated on Sep 10, 2026. We recommend migrating to Claude Haiku 4.5 (openrouter.ai/anthropic/claude-haiku-4.5)."
+      },
+      {
+        "date": "2026-12-16",
         "raw": null,
         "reason": "unparseable response: Error code: 404 - Claude 3 Haiku was deprecated on Sep 10, 2026. We recommend migrating to Claude Haiku 4.5 (openrouter.ai/anthropic/claude-haiku-4.5)."
       }
@@ -1822,7 +1831,7 @@
     ]
   },
   "deepseek": {
-    "cash": -915761.8940390081,
+    "cash": -923249.6882543331,
     "nav_history": [
       {
         "date": "2026-07-21",
@@ -2251,50 +2260,44 @@
       {
         "date": "2026-12-15",
         "nav": 7636.464887280017
+      },
+      {
+        "date": "2026-12-16",
+        "nav": 42735.718267972465
       }
     ],
     "pending_orders": [
       {
         "action": "buy",
-        "ticker": "ORCL",
+        "ticker": "BMY",
         "weight_pct": 5.0
       },
       {
         "action": "buy",
-        "ticker": "PFE",
-        "weight_pct": 3.0
+        "ticker": "BA",
+        "weight_pct": 5.0
       },
       {
         "action": "buy",
-        "ticker": "ADBE",
-        "weight_pct": 3.0
+        "ticker": "INTC",
+        "weight_pct": 5.0
       },
       {
         "action": "buy",
-        "ticker": "BKNG",
-        "weight_pct": 3.0
+        "ticker": "TXN",
+        "weight_pct": 5.0
       },
       {
         "action": "buy",
-        "ticker": "NFLX",
-        "weight_pct": 3.0
-      },
-      {
-        "action": "sell",
-        "ticker": "F",
-        "weight_pct": 2.0
-      },
-      {
-        "action": "sell",
-        "ticker": "T",
-        "weight_pct": 2.0
+        "ticker": "QCOM",
+        "weight_pct": 5.0
       }
     ],
     "positions": {
       "AAPL": 95.91948689248679,
       "ABT": 31.3452569630404,
       "ACN": 5.535042562960246,
-      "ADBE": 166.39391490108827,
+      "ADBE": 174.65293651062382,
       "AMD": 12.963732291460277,
       "AMGN": 26.390916406531527,
       "AMT": 4.141671367888338,
@@ -2302,7 +2305,7 @@
       "AVGO": 38.509964874297154,
       "AXP": 16.92650984793096,
       "BA": 207.85048621634616,
-      "BKNG": 7.040783375875298,
+      "BKNG": 18.073554191223238,
       "BMY": 390.2465912603123,
       "C": 51.73790797626103,
       "CAT": 42.00614243613954,
@@ -2319,7 +2322,7 @@
       "DOW": 40.71866893966956,
       "DUK": 30.835939233222422,
       "EMR": 6.962465464244053,
-      "F": 2585.260633389148,
+      "F": 2488.6189946772306,
       "FDX": 33.70597644836291,
       "GE": 109.58680189655371,
       "GM": 313.50873135045975,
@@ -2339,10 +2342,11 @@
       "MS": 26.954992553288886,
       "MSFT": 86.41030037510558,
       "NEE": 58.02759279941519,
-      "NFLX": 364.1545080607841,
+      "NFLX": 391.9261647198631,
       "NVDA": 132.20446937929145,
-      "ORCL": 286.4639277459872,
+      "ORCL": 315.3875077487475,
       "PEP": 36.27021442827535,
+      "PFE": 62.40348421458242,
       "PM": 17.42282892066671,
       "PYPL": 135.85092132409514,
       "QCOM": 221.63599311428234,
@@ -2351,7 +2355,7 @@
       "SCHW": 36.24059445775421,
       "SO": 19.038372818036116,
       "SPG": 49.053112349883534,
-      "T": 988.4719246972569,
+      "T": 937.8359536722359,
       "TGT": 0.7072285175100745,
       "TMO": 9.067909388074368,
       "TMUS": 203.13803174479185,
@@ -2971,6 +2975,33 @@
       },
       {
         "date": "2026-12-10",
+        "raw": {
+          "action": "sell",
+          "ticker": "TGT",
+          "weight_pct": 0.0
+        },
+        "reason": "invalid sell weight_pct 0.0"
+      },
+      {
+        "date": "2026-12-16",
+        "raw": {
+          "action": "sell",
+          "ticker": "IBM",
+          "weight_pct": 0.0
+        },
+        "reason": "invalid sell weight_pct 0.0"
+      },
+      {
+        "date": "2026-12-16",
+        "raw": {
+          "action": "sell",
+          "ticker": "MDLZ",
+          "weight_pct": 0.0
+        },
+        "reason": "invalid sell weight_pct 0.0"
+      },
+      {
+        "date": "2026-12-16",
         "raw": {
           "action": "sell",
           "ticker": "TGT",
@@ -8928,11 +8959,74 @@
         "shares": 0.29615452089636823,
         "status": "filled",
         "ticker": "MET"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-16",
+        "fee": 0.0,
+        "price": 99.56999969482422,
+        "shares": 28.923580002760357,
+        "status": "filled",
+        "ticker": "ORCL"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-16",
+        "fee": 0.0,
+        "price": 27.690000534057617,
+        "shares": 62.40348421458242,
+        "status": "filled",
+        "ticker": "PFE"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-16",
+        "fee": 0.0,
+        "price": 209.22000122070312,
+        "shares": 8.25902160953556,
+        "status": "filled",
+        "ticker": "ADBE"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-16",
+        "fee": 0.0,
+        "price": 156.6199951171875,
+        "shares": 11.032770815347941,
+        "status": "filled",
+        "ticker": "BKNG"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-16",
+        "fee": 0.0,
+        "price": 62.220001220703125,
+        "shares": 27.771656659079,
+        "status": "filled",
+        "ticker": "NFLX"
+      },
+      {
+        "action": "sell",
+        "date": "2026-12-16",
+        "fee": 0.0,
+        "price": 11.920000076293945,
+        "shares": 96.64163871191752,
+        "status": "filled",
+        "ticker": "F"
+      },
+      {
+        "action": "sell",
+        "date": "2026-12-16",
+        "fee": 0.0,
+        "price": 22.75,
+        "shares": 50.63597102502105,
+        "status": "filled",
+        "ticker": "T"
       }
     ]
   },
   "gemini": {
-    "cash": -296891.7143275298,
+    "cash": -290120.0896590523,
     "liquidations": 1,
     "nav_history": [
       {
@@ -9366,70 +9460,38 @@
       {
         "date": "2026-12-15",
         "nav": 93318.54045272019
+      },
+      {
+        "date": "2026-12-16",
+        "nav": 97701.94809621613
       }
     ],
     "pending_orders": [
       {
-        "action": "sell",
-        "ticker": "PFE",
-        "weight_pct": 4.29
-      },
-      {
-        "action": "sell",
-        "ticker": "ADBE",
-        "weight_pct": 3.22
-      },
-      {
-        "action": "sell",
-        "ticker": "IBM",
-        "weight_pct": 2.64
-      },
-      {
-        "action": "sell",
-        "ticker": "ACN",
-        "weight_pct": 2.52
-      },
-      {
-        "action": "sell",
-        "ticker": "MRK",
-        "weight_pct": 2.43
-      },
-      {
-        "action": "sell",
-        "ticker": "BKNG",
-        "weight_pct": 2.34
-      },
-      {
-        "action": "sell",
-        "ticker": "NFLX",
-        "weight_pct": 2.26
-      },
-      {
-        "action": "sell",
-        "ticker": "BMY",
-        "weight_pct": 2.05
+        "action": "buy",
+        "ticker": "TSLA",
+        "weight_pct": 3.84
       },
       {
         "action": "buy",
-        "ticker": "ORCL",
-        "weight_pct": 9.3
+        "ticker": "PEP",
+        "weight_pct": 3.61
       }
     ],
     "positions": {
       "AAPL": 2.9798443895007107,
       "ABBV": 21.27839667059873,
       "ABT": 62.378048669796534,
-      "ACN": 120.60999288738189,
-      "ADBE": 16.869785067079267,
+      "ACN": 109.59455805118442,
+      "ADBE": 0.8314228977847691,
       "AMD": 6.902225740279547,
       "AMGN": 25.167619327557038,
       "AVGO": 11.217398301217761,
       "AXP": 3.3768538090747056,
       "BA": 6.391371769617392,
       "BAC": 22.568289045078078,
-      "BKNG": 98.68079328238991,
+      "BKNG": 83.11124558977617,
       "BLK": 0.9366918608603119,
-      "BMY": 16.694757702701878,
       "BRK-B": 1.8081265082135014,
       "C": 9.40275915130162,
       "CAT": 13.488941669546465,
@@ -9458,7 +9520,7 @@
       "GS": 1.2910894815683889,
       "HD": 2.9246781875405516,
       "HON": 75.50415172902684,
-      "IBM": 64.55461530136157,
+      "IBM": 54.55050254815548,
       "INTC": 39.728690340641364,
       "JNJ": 3.949757607392602,
       "JPM": 3.3760693242740962,
@@ -9475,15 +9537,13 @@
       "MET": 14.32288103341279,
       "META": 16.376815034593083,
       "MO": 13.15632338530897,
-      "MRK": 7.2669893676849275,
       "MS": 6.320691283794783,
       "MSFT": 55.644096123474455,
       "NEE": 12.269398624479381,
-      "NFLX": 38.70987693094528,
+      "NFLX": 0.8581438690433743,
       "NKE": 29.669830396977254,
-      "ORCL": 10.596588780742998,
+      "ORCL": 107.92996489174215,
       "PEP": 7.575981549929444,
-      "PFE": 36.283112634012475,
       "PG": 5.844987508594052,
       "PM": 5.576510073785165,
       "PYPL": 18.626483547622172,
@@ -14140,6 +14200,78 @@
           "weight_pct": 2.52
         },
         "reason": "cannot short NVDA (long_only)"
+      },
+      {
+        "date": "2026-12-16",
+        "raw": {
+          "action": "sell",
+          "ticker": "BMY",
+          "weight_pct": -8.4
+        },
+        "reason": "cannot short BMY (long_only)"
+      },
+      {
+        "date": "2026-12-16",
+        "raw": {
+          "action": "sell",
+          "ticker": "BA",
+          "weight_pct": -5.44
+        },
+        "reason": "invalid sell weight_pct -5.44"
+      },
+      {
+        "date": "2026-12-16",
+        "raw": {
+          "action": "sell",
+          "ticker": "INTC",
+          "weight_pct": -5.11
+        },
+        "reason": "invalid sell weight_pct -5.11"
+      },
+      {
+        "date": "2026-12-16",
+        "raw": {
+          "action": "sell",
+          "ticker": "TXN",
+          "weight_pct": -5.08
+        },
+        "reason": "invalid sell weight_pct -5.08"
+      },
+      {
+        "date": "2026-12-16",
+        "raw": {
+          "action": "sell",
+          "ticker": "QCOM",
+          "weight_pct": -4.69
+        },
+        "reason": "invalid sell weight_pct -4.69"
+      },
+      {
+        "date": "2026-12-16",
+        "raw": {
+          "action": "sell",
+          "ticker": "META",
+          "weight_pct": -4.1
+        },
+        "reason": "invalid sell weight_pct -4.1"
+      },
+      {
+        "date": "2026-12-16",
+        "raw": {
+          "action": "sell",
+          "ticker": "NFLX",
+          "weight_pct": -4.01
+        },
+        "reason": "invalid sell weight_pct -4.01"
+      },
+      {
+        "date": "2026-12-16",
+        "raw": {
+          "action": "sell",
+          "ticker": "GILD",
+          "weight_pct": -3.98
+        },
+        "reason": "invalid sell weight_pct -3.98"
       }
     ],
     "trades": [
@@ -27408,6 +27540,87 @@
         "shares": 14.32288103341279,
         "status": "filled",
         "ticker": "MET"
+      },
+      {
+        "action": "sell",
+        "date": "2026-12-16",
+        "fee": 0.0,
+        "price": 27.690000534057617,
+        "shares": 36.283112634012475,
+        "status": "filled",
+        "ticker": "PFE"
+      },
+      {
+        "action": "sell",
+        "date": "2026-12-16",
+        "fee": 0.0,
+        "price": 209.22000122070312,
+        "shares": 16.038362169294498,
+        "status": "filled",
+        "ticker": "ADBE"
+      },
+      {
+        "action": "sell",
+        "date": "2026-12-16",
+        "fee": 0.0,
+        "price": 275.0,
+        "shares": 10.004112753206083,
+        "status": "filled",
+        "ticker": "IBM"
+      },
+      {
+        "action": "sell",
+        "date": "2026-12-16",
+        "fee": 0.0,
+        "price": 238.39999389648438,
+        "shares": 11.015434836197466,
+        "status": "filled",
+        "ticker": "ACN"
+      },
+      {
+        "action": "sell",
+        "date": "2026-12-16",
+        "fee": 0.0,
+        "price": 138.5,
+        "shares": 7.2669893676849275,
+        "status": "filled",
+        "ticker": "MRK"
+      },
+      {
+        "action": "sell",
+        "date": "2026-12-16",
+        "fee": 0.0,
+        "price": 156.6199951171875,
+        "shares": 15.569547692613735,
+        "status": "filled",
+        "ticker": "BKNG"
+      },
+      {
+        "action": "sell",
+        "date": "2026-12-16",
+        "fee": 0.0,
+        "price": 62.220001220703125,
+        "shares": 37.8517330619019,
+        "status": "filled",
+        "ticker": "NFLX"
+      },
+      {
+        "action": "sell",
+        "date": "2026-12-16",
+        "fee": 0.0,
+        "price": 55.439998626708984,
+        "shares": 16.694757702701878,
+        "status": "filled",
+        "ticker": "BMY"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-16",
+        "fee": 0.0,
+        "price": 99.56999969482422,
+        "shares": 97.33337611099914,
+        "status": "filled",
+        "ticker": "ORCL"
       }
     ]
   },
@@ -27841,6 +28054,10 @@
       {
         "date": "2026-12-15",
         "nav": 80605.64568132994
+      },
+      {
+        "date": "2026-12-16",
+        "nav": 83438.15220612689
       }
     ],
     "pending_orders": [],
@@ -29363,6 +29580,11 @@
       },
       {
         "date": "2026-12-15",
+        "raw": null,
+        "reason": "unparseable response: Error code: 404 - This model is unavailable for free. The paid version is available now - use this slug instead: openai/gpt-oss-20b"
+      },
+      {
+        "date": "2026-12-16",
         "raw": null,
         "reason": "unparseable response: Error code: 404 - This model is unavailable for free. The paid version is available now - use this slug instead: openai/gpt-oss-20b"
       }
@@ -31118,6 +31340,10 @@
       {
         "date": "2026-12-15",
         "nav": 100000
+      },
+      {
+        "date": "2026-12-16",
+        "nav": 100000
       }
     ],
     "pending_orders": [],
@@ -31480,6 +31706,11 @@
       },
       {
         "date": "2026-12-15",
+        "raw": null,
+        "reason": "unparseable response: Error code: 404 - This model is unavailable for free. The paid version is available now - use this slug instead: openai/gpt-oss-20b"
+      },
+      {
+        "date": "2026-12-16",
         "raw": null,
         "reason": "unparseable response: Error code: 404 - This model is unavailable for free. The paid version is available now - use this slug instead: openai/gpt-oss-20b"
       }
@@ -31916,9 +32147,64 @@
       {
         "date": "2026-12-15",
         "nav": 78661.54364511621
+      },
+      {
+        "date": "2026-12-16",
+        "nav": 79664.22959745041
       }
     ],
-    "pending_orders": [],
+    "pending_orders": [
+      {
+        "action": "buy",
+        "ticker": "TSLA",
+        "weight_pct": 0.05
+      },
+      {
+        "action": "buy",
+        "ticker": "XOM",
+        "weight_pct": 0.05
+      },
+      {
+        "action": "buy",
+        "ticker": "VZ",
+        "weight_pct": 0.05
+      },
+      {
+        "action": "sell",
+        "ticker": "BMY",
+        "weight_pct": 0.02
+      },
+      {
+        "action": "sell",
+        "ticker": "INTC",
+        "weight_pct": 0.02
+      },
+      {
+        "action": "sell",
+        "ticker": "TXN",
+        "weight_pct": 0.02
+      },
+      {
+        "action": "sell",
+        "ticker": "QCOM",
+        "weight_pct": 0.01
+      },
+      {
+        "action": "sell",
+        "ticker": "META",
+        "weight_pct": 0.01
+      },
+      {
+        "action": "sell",
+        "ticker": "NFLX",
+        "weight_pct": 0.01
+      },
+      {
+        "action": "sell",
+        "ticker": "GILD",
+        "weight_pct": 0.01
+      }
+    ],
     "positions": {
       "ACN": 62.03187011411277,
       "ADBE": 59.001799000381084,
@@ -34131,6 +34417,15 @@
           "weight_pct": 0.0
         },
         "reason": "invalid sell weight_pct 0.0"
+      },
+      {
+        "date": "2026-12-16",
+        "raw": {
+          "action": "sell",
+          "ticker": "BA",
+          "weight_pct": 0.01
+        },
+        "reason": "cannot short BA (long_only)"
       }
     ],
     "trades": [
@@ -43539,6 +43834,10 @@
       {
         "date": "2026-12-15",
         "nav": 100000
+      },
+      {
+        "date": "2026-12-16",
+        "nav": 100000
       }
     ],
     "pending_orders": [],
@@ -44076,6 +44375,11 @@
       },
       {
         "date": "2026-12-15",
+        "raw": null,
+        "reason": "unparseable response: Error code: 404 - qwen/qwen-2.5-7b-instruct is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models"
+      },
+      {
+        "date": "2026-12-16",
         "raw": null,
         "reason": "unparseable response: Error code: 404 - qwen/qwen-2.5-7b-instruct is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models"
       }
