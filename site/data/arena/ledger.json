@@ -458,6 +458,10 @@
       {
         "date": "2026-12-23",
         "nav": 100000
+      },
+      {
+        "date": "2026-12-24",
+        "nav": 100000
       }
     ],
     "pending_orders": [],
@@ -842,6 +846,11 @@
       },
       {
         "date": "2026-12-23",
+        "raw": null,
+        "reason": "unparseable response: Error code: 404 - Claude 3 Haiku was deprecated on Sep 10, 2026. We recommend migrating to Claude Haiku 4.5 (openrouter.ai/anthropic/claude-haiku-4.5)."
+      },
+      {
+        "date": "2026-12-24",
         "raw": null,
         "reason": "unparseable response: Error code: 404 - Claude 3 Haiku was deprecated on Sep 10, 2026. We recommend migrating to Claude Haiku 4.5 (openrouter.ai/anthropic/claude-haiku-4.5)."
       }
@@ -2329,46 +2338,58 @@
       {
         "date": "2026-12-23",
         "nav": 64627.75284966956
+      },
+      {
+        "date": "2026-12-24",
+        "nav": 60187.51221532357
       }
     ],
     "pending_orders": [
       {
-        "action": "sell",
+        "action": "buy",
         "ticker": "AMD",
-        "weight_pct": 25.0
-      },
-      {
-        "action": "sell",
-        "ticker": "NVDA",
-        "weight_pct": 25.0
-      },
-      {
-        "action": "sell",
-        "ticker": "ORCL",
-        "weight_pct": 20.0
+        "weight_pct": 35.0
       },
       {
         "action": "buy",
-        "ticker": "GM",
+        "ticker": "NVDA",
+        "weight_pct": 35.0
+      },
+      {
+        "action": "buy",
+        "ticker": "INTC",
         "weight_pct": 30.0
       },
       {
         "action": "buy",
-        "ticker": "F",
-        "weight_pct": 20.0
+        "ticker": "ORCL",
+        "weight_pct": 15.0
       },
       {
         "action": "buy",
-        "ticker": "BA",
-        "weight_pct": 20.0
+        "ticker": "GM",
+        "weight_pct": 35.0
+      },
+      {
+        "action": "buy",
+        "ticker": "AVGO",
+        "weight_pct": 15.0
+      },
+      {
+        "action": "buy",
+        "ticker": "TXN",
+        "weight_pct": 15.0
       }
     ],
     "positions": {
       "ADBE": 79.77678345891158,
-      "AMD": 63.48925377702533,
+      "AMD": 31.774927801249877,
+      "BA": 75.66289665305621,
+      "F": 970.5140543971538,
+      "GM": 198.80993202901024,
       "INTC": 282.4822041240407,
-      "NVDA": 231.6377697831742,
-      "ORCL": 131.99593960460743,
+      "NVDA": 118.95669683430765,
+      "ORCL": 28.730479160973744,
       "PFE": 639.238246105932
     },
     "rejected": [
@@ -3071,6 +3092,24 @@
         "raw": {
           "action": "sell",
           "ticker": "AMD",
+          "weight_pct": 0
+        },
+        "reason": "invalid sell weight_pct 0.0"
+      },
+      {
+        "date": "2026-12-24",
+        "raw": {
+          "action": "sell",
+          "ticker": "F",
+          "weight_pct": 0
+        },
+        "reason": "invalid sell weight_pct 0.0"
+      },
+      {
+        "date": "2026-12-24",
+        "raw": {
+          "action": "sell",
+          "ticker": "BA",
           "weight_pct": 0
         },
         "reason": "invalid sell weight_pct 0.0"
@@ -9925,11 +9964,65 @@
         "shares": 639.238246105932,
         "status": "filled",
         "ticker": "PFE"
+      },
+      {
+        "action": "sell",
+        "date": "2026-12-24",
+        "fee": 0.0,
+        "price": 479.29998779296875,
+        "shares": 31.714325975775456,
+        "status": "filled",
+        "ticker": "AMD"
+      },
+      {
+        "action": "sell",
+        "date": "2026-12-24",
+        "fee": 0.0,
+        "price": 134.89999389648438,
+        "shares": 112.68107294886656,
+        "status": "filled",
+        "ticker": "NVDA"
+      },
+      {
+        "action": "sell",
+        "date": "2026-12-24",
+        "fee": 0.0,
+        "price": 117.76000213623047,
+        "shares": 103.26546044363369,
+        "status": "filled",
+        "ticker": "ORCL"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-24",
+        "fee": 0.0,
+        "price": 91.75,
+        "shares": 198.80993202901024,
+        "status": "filled",
+        "ticker": "GM"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-24",
+        "fee": 0.0,
+        "price": 12.529999732971191,
+        "shares": 970.5140543971538,
+        "status": "filled",
+        "ticker": "F"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-24",
+        "fee": -1.8189894035458565e-12,
+        "price": 160.72000122070312,
+        "shares": 75.66289665305621,
+        "status": "filled",
+        "ticker": "BA"
       }
     ]
   },
   "gemini": {
-    "cash": -446326.678652951,
+    "cash": -451949.38147244236,
     "liquidations": 1,
     "nav_history": [
       {
@@ -10387,58 +10480,27 @@
       {
         "date": "2026-12-23",
         "nav": 115979.12219724932
+      },
+      {
+        "date": "2026-12-24",
+        "nav": 112376.49236235657
       }
     ],
     "pending_orders": [
       {
-        "action": "sell",
-        "ticker": "CHTR",
-        "weight_pct": 0.4
-      },
-      {
-        "action": "sell",
-        "ticker": "TGT",
-        "weight_pct": 0.3
-      },
-      {
         "action": "buy",
-        "ticker": "NVDA",
+        "ticker": "GILD",
         "weight_pct": 1.5
       },
       {
         "action": "buy",
-        "ticker": "LLY",
-        "weight_pct": 0.8
+        "ticker": "CMCSA",
+        "weight_pct": 1.0
       },
       {
         "action": "buy",
-        "ticker": "AMD",
-        "weight_pct": 0.7
-      },
-      {
-        "action": "buy",
-        "ticker": "GOOGL",
-        "weight_pct": 0.6
-      },
-      {
-        "action": "buy",
-        "ticker": "GOOG",
-        "weight_pct": 0.6
-      },
-      {
-        "action": "buy",
-        "ticker": "DHR",
-        "weight_pct": 0.5
-      },
-      {
-        "action": "buy",
-        "ticker": "GE",
-        "weight_pct": 0.5
-      },
-      {
-        "action": "buy",
-        "ticker": "BA",
-        "weight_pct": 0.5
+        "ticker": "ACN",
+        "weight_pct": 1.0
       }
     ],
     "positions": {
@@ -10447,19 +10509,19 @@
       "ABT": 62.378048669796534,
       "ACN": 97.03084689212604,
       "ADBE": 1.9814302059860238,
-      "AMD": 39.00467082181133,
+      "AMD": 40.64702094652866,
       "AMGN": 25.167619327557038,
       "AMZN": 53.033389497554246,
       "AVGO": 48.62162842670927,
       "AXP": 3.3768538090747056,
-      "BA": 5.637591914552881,
+      "BA": 9.136038142020382,
       "BAC": 26.38126662559661,
       "BKNG": 65.76070862003661,
       "BLK": 0.9366918608603119,
       "BRK-B": 1.8081265082135014,
       "C": 9.40275915130162,
       "CAT": 20.149784635854147,
-      "CHTR": 135.63188090907954,
+      "CHTR": 133.0670718485491,
       "CL": 10.316147669253146,
       "COF": 5.993040435889759,
       "COP": 24.550380352966535,
@@ -10468,18 +10530,18 @@
       "CSCO": 93.95991194712248,
       "CVS": 12.423721077771754,
       "CVX": 17.121251658033234,
-      "DHR": 4.0377822231510985,
+      "DHR": 6.380575064605853,
       "DIS": 7.677749254026318,
       "DOW": 83.85957722028887,
       "DUK": 7.854385247153272,
       "F": 57.71287668528795,
       "FDX": 3.405678954440412,
       "GD": 2.708459117352163,
-      "GE": 9.39912033344027,
+      "GE": 11.030165684961583,
       "GILD": 6.015008366720828,
       "GM": 6.504417044246695,
-      "GOOG": 103.59636705192874,
-      "GOOGL": 102.1669615934025,
+      "GOOG": 105.97575951555952,
+      "GOOGL": 104.51268647164532,
       "GS": 1.2910894815683889,
       "HD": 2.9246781875405516,
       "HON": 75.50415172902684,
@@ -10490,7 +10552,7 @@
       "KHC": 413.0173607582257,
       "KO": 10.71714429795931,
       "LIN": 2.0000756573405267,
-      "LLY": 5.340633955514092,
+      "LLY": 6.015618189973855,
       "LMT": 1.6566444987379907,
       "LOW": 4.3863865687977,
       "MA": 1.5444780130013809,
@@ -10503,7 +10565,7 @@
       "MS": 6.320691283794783,
       "MSFT": 91.66201512327694,
       "NEE": 12.269398624479381,
-      "NVDA": 165.2776405746124,
+      "NVDA": 177.7817986336691,
       "ORCL": 154.57319837105823,
       "PEP": 33.624434382874384,
       "PG": 5.844987508594052,
@@ -10515,7 +10577,7 @@
       "SCHW": 69.96605266741999,
       "SO": 10.796757669870475,
       "SPG": 4.496700603208371,
-      "TGT": 6.153623058176215,
+      "TGT": 4.057424698217144,
       "TMO": 17.946699670775992,
       "TSLA": 8.540415443768834,
       "TXN": 83.73195339122319,
@@ -16068,6 +16130,33 @@
           "weight_pct": -0.5
         },
         "reason": "invalid sell weight_pct -0.5"
+      },
+      {
+        "date": "2026-12-24",
+        "raw": {
+          "action": "sell",
+          "ticker": "AMD",
+          "weight_pct": -2.0
+        },
+        "reason": "invalid sell weight_pct -2.0"
+      },
+      {
+        "date": "2026-12-24",
+        "raw": {
+          "action": "sell",
+          "ticker": "NVDA",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-24",
+        "raw": {
+          "action": "sell",
+          "ticker": "INTC",
+          "weight_pct": -1.0
+        },
+        "reason": "invalid sell weight_pct -1.0"
       }
     ],
     "trades": [
@@ -29975,6 +30064,96 @@
         "shares": 3.8129775805185298,
         "status": "filled",
         "ticker": "BAC"
+      },
+      {
+        "action": "sell",
+        "date": "2026-12-24",
+        "fee": 0.0,
+        "price": 175.3800048828125,
+        "shares": 2.5648090605304543,
+        "status": "filled",
+        "ticker": "CHTR"
+      },
+      {
+        "action": "sell",
+        "date": "2026-12-24",
+        "fee": 0.0,
+        "price": 160.94000244140625,
+        "shares": 2.096198359959071,
+        "status": "filled",
+        "ticker": "TGT"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-24",
+        "fee": 0.0,
+        "price": 134.89999389648438,
+        "shares": 12.504158059056687,
+        "status": "filled",
+        "ticker": "NVDA"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-24",
+        "fee": 0.0,
+        "price": 1332.8199462890625,
+        "shares": 0.674984234459763,
+        "status": "filled",
+        "ticker": "LLY"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-24",
+        "fee": 0.0,
+        "price": 479.29998779296875,
+        "shares": 1.642350124717331,
+        "status": "filled",
+        "ticker": "AMD"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-24",
+        "fee": 0.0,
+        "price": 287.6400146484375,
+        "shares": 2.345724878242821,
+        "status": "filled",
+        "ticker": "GOOGL"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-24",
+        "fee": 0.0,
+        "price": 283.57000732421875,
+        "shares": 2.379392463630773,
+        "status": "filled",
+        "ticker": "GOOG"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-24",
+        "fee": 0.0,
+        "price": 240.0,
+        "shares": 2.3427928414547545,
+        "status": "filled",
+        "ticker": "DHR"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-24",
+        "fee": 0.0,
+        "price": 344.7300109863281,
+        "shares": 1.6310453515213121,
+        "status": "filled",
+        "ticker": "GE"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-24",
+        "fee": 0.0,
+        "price": 160.72000122070312,
+        "shares": 3.4984462274675017,
+        "status": "filled",
+        "ticker": "BA"
       }
     ]
   },
@@ -30432,6 +30611,10 @@
       {
         "date": "2026-12-23",
         "nav": 114270.96962156886
+      },
+      {
+        "date": "2026-12-24",
+        "nav": 111555.41874273383
       }
     ],
     "pending_orders": [],
@@ -31984,6 +32167,11 @@
       },
       {
         "date": "2026-12-23",
+        "raw": null,
+        "reason": "unparseable response: Error code: 404 - This model is unavailable for free. The paid version is available now - use this slug instead: openai/gpt-oss-20b"
+      },
+      {
+        "date": "2026-12-24",
         "raw": null,
         "reason": "unparseable response: Error code: 404 - This model is unavailable for free. The paid version is available now - use this slug instead: openai/gpt-oss-20b"
       }
@@ -33763,6 +33951,10 @@
       {
         "date": "2026-12-23",
         "nav": 100000
+      },
+      {
+        "date": "2026-12-24",
+        "nav": 100000
       }
     ],
     "pending_orders": [],
@@ -34157,12 +34349,17 @@
         "date": "2026-12-23",
         "raw": null,
         "reason": "unparseable response: Error code: 404 - This model is unavailable for free. The paid version is available now - use this slug instead: openai/gpt-oss-20b"
+      },
+      {
+        "date": "2026-12-24",
+        "raw": null,
+        "reason": "unparseable response: Error code: 404 - This model is unavailable for free. The paid version is available now - use this slug instead: openai/gpt-oss-20b"
       }
     ],
     "trades": []
   },
   "llama": {
-    "cash": -465921.68422330945,
+    "cash": -466243.2912278566,
     "nav_history": [
       {
         "date": "2026-07-21",
@@ -34615,23 +34812,17 @@
       {
         "date": "2026-12-23",
         "nav": 110693.95187334117
+      },
+      {
+        "date": "2026-12-24",
+        "nav": 108488.10914245521
       }
     ],
     "pending_orders": [
       {
         "action": "buy",
-        "ticker": "GM",
-        "weight_pct": 0.1
-      },
-      {
-        "action": "buy",
-        "ticker": "F",
-        "weight_pct": 0.1
-      },
-      {
-        "action": "buy",
-        "ticker": "BA",
-        "weight_pct": 0.1
+        "ticker": "AMD",
+        "weight_pct": 0.045
       }
     ],
     "positions": {
@@ -34644,6 +34835,7 @@
       "AMZN": 38.54782661705905,
       "AVGO": 81.10454936938864,
       "AXP": 17.354521614199612,
+      "BA": 0.6670130290866889,
       "BAC": 54.35160969327875,
       "BKNG": 10.969669581429716,
       "BLK": 1.4540863365093095,
@@ -34657,10 +34849,10 @@
       "CRM": 85.95858857560195,
       "CSCO": 139.6383025810987,
       "DOW": 193.29043538165897,
-      "F": 0.4742034028065847,
+      "F": 9.029856805331999,
       "GE": 0.11280159153543678,
       "GILD": 0.6208943511215845,
-      "GM": 50.33067966131538,
+      "GM": 51.4990974798335,
       "GOOGL": 0.03309826487699331,
       "GS": 8.202510602022217,
       "HD": 15.501120767872868,
@@ -36870,6 +37062,366 @@
           "weight_pct": -0.05
         },
         "reason": "weight_pct -0.05 out of range (0, 50]"
+      },
+      {
+        "date": "2026-12-24",
+        "raw": {
+          "action": "sell",
+          "ticker": "NVDA",
+          "weight_pct": 0.0
+        },
+        "reason": "invalid sell weight_pct 0.0"
+      },
+      {
+        "date": "2026-12-24",
+        "raw": {
+          "action": "sell",
+          "ticker": "INTC",
+          "weight_pct": 0.0
+        },
+        "reason": "invalid sell weight_pct 0.0"
+      },
+      {
+        "date": "2026-12-24",
+        "raw": {
+          "action": "sell",
+          "ticker": "ACN",
+          "weight_pct": 0.0
+        },
+        "reason": "invalid sell weight_pct 0.0"
+      },
+      {
+        "date": "2026-12-24",
+        "raw": {
+          "action": "sell",
+          "ticker": "CMCSA",
+          "weight_pct": 0.0
+        },
+        "reason": "invalid sell weight_pct 0.0"
+      },
+      {
+        "date": "2026-12-24",
+        "raw": {
+          "action": "sell",
+          "ticker": "TXN",
+          "weight_pct": 0.0
+        },
+        "reason": "invalid sell weight_pct 0.0"
+      },
+      {
+        "date": "2026-12-24",
+        "raw": {
+          "action": "sell",
+          "ticker": "GM",
+          "weight_pct": 0.0
+        },
+        "reason": "invalid sell weight_pct 0.0"
+      },
+      {
+        "date": "2026-12-24",
+        "raw": {
+          "action": "sell",
+          "ticker": "ORCL",
+          "weight_pct": 0.0
+        },
+        "reason": "invalid sell weight_pct 0.0"
+      },
+      {
+        "date": "2026-12-24",
+        "raw": {
+          "action": "sell",
+          "ticker": "AVGO",
+          "weight_pct": 0.0
+        },
+        "reason": "invalid sell weight_pct 0.0"
+      },
+      {
+        "date": "2026-12-24",
+        "raw": {
+          "action": "buy",
+          "ticker": "AMD",
+          "weight_pct": 0.0
+        },
+        "reason": "weight_pct 0.0 out of range (0, 50]"
+      },
+      {
+        "date": "2026-12-24",
+        "raw": {
+          "action": "buy",
+          "ticker": "AMD",
+          "weight_pct": 0.0
+        },
+        "reason": "weight_pct 0.0 out of range (0, 50]"
+      },
+      {
+        "date": "2026-12-24",
+        "raw": {
+          "action": "buy",
+          "ticker": "AMD",
+          "weight_pct": 0.0
+        },
+        "reason": "weight_pct 0.0 out of range (0, 50]"
+      },
+      {
+        "date": "2026-12-24",
+        "raw": {
+          "action": "buy",
+          "ticker": "AMD",
+          "weight_pct": 0.0
+        },
+        "reason": "weight_pct 0.0 out of range (0, 50]"
+      },
+      {
+        "date": "2026-12-24",
+        "raw": {
+          "action": "buy",
+          "ticker": "AMD",
+          "weight_pct": 0.0
+        },
+        "reason": "weight_pct 0.0 out of range (0, 50]"
+      },
+      {
+        "date": "2026-12-24",
+        "raw": {
+          "action": "buy",
+          "ticker": "AMD",
+          "weight_pct": 0.0
+        },
+        "reason": "weight_pct 0.0 out of range (0, 50]"
+      },
+      {
+        "date": "2026-12-24",
+        "raw": {
+          "action": "buy",
+          "ticker": "AMD",
+          "weight_pct": 0.0
+        },
+        "reason": "weight_pct 0.0 out of range (0, 50]"
+      },
+      {
+        "date": "2026-12-24",
+        "raw": {
+          "action": "buy",
+          "ticker": "AMD",
+          "weight_pct": 0.0
+        },
+        "reason": "weight_pct 0.0 out of range (0, 50]"
+      },
+      {
+        "date": "2026-12-24",
+        "raw": {
+          "action": "buy",
+          "ticker": "AMD",
+          "weight_pct": 0.0
+        },
+        "reason": "weight_pct 0.0 out of range (0, 50]"
+      },
+      {
+        "date": "2026-12-24",
+        "raw": {
+          "action": "buy",
+          "ticker": "AMD",
+          "weight_pct": 0.0
+        },
+        "reason": "weight_pct 0.0 out of range (0, 50]"
+      },
+      {
+        "date": "2026-12-24",
+        "raw": {
+          "action": "buy",
+          "ticker": "AMD",
+          "weight_pct": 0.0
+        },
+        "reason": "weight_pct 0.0 out of range (0, 50]"
+      },
+      {
+        "date": "2026-12-24",
+        "raw": {
+          "action": "buy",
+          "ticker": "AMD",
+          "weight_pct": 0.0
+        },
+        "reason": "weight_pct 0.0 out of range (0, 50]"
+      },
+      {
+        "date": "2026-12-24",
+        "raw": {
+          "action": "buy",
+          "ticker": "AMD",
+          "weight_pct": 0.0
+        },
+        "reason": "weight_pct 0.0 out of range (0, 50]"
+      },
+      {
+        "date": "2026-12-24",
+        "raw": {
+          "action": "buy",
+          "ticker": "AMD",
+          "weight_pct": 0.0
+        },
+        "reason": "weight_pct 0.0 out of range (0, 50]"
+      },
+      {
+        "date": "2026-12-24",
+        "raw": {
+          "action": "buy",
+          "ticker": "AMD",
+          "weight_pct": 0.0
+        },
+        "reason": "weight_pct 0.0 out of range (0, 50]"
+      },
+      {
+        "date": "2026-12-24",
+        "raw": {
+          "action": "buy",
+          "ticker": "AMD",
+          "weight_pct": 0.0
+        },
+        "reason": "weight_pct 0.0 out of range (0, 50]"
+      },
+      {
+        "date": "2026-12-24",
+        "raw": {
+          "action": "buy",
+          "ticker": "AMD",
+          "weight_pct": 0.0
+        },
+        "reason": "weight_pct 0.0 out of range (0, 50]"
+      },
+      {
+        "date": "2026-12-24",
+        "raw": {
+          "action": "buy",
+          "ticker": "AMD",
+          "weight_pct": 0.0
+        },
+        "reason": "weight_pct 0.0 out of range (0, 50]"
+      },
+      {
+        "date": "2026-12-24",
+        "raw": {
+          "action": "buy",
+          "ticker": "AMD",
+          "weight_pct": 0.0
+        },
+        "reason": "weight_pct 0.0 out of range (0, 50]"
+      },
+      {
+        "date": "2026-12-24",
+        "raw": {
+          "action": "buy",
+          "ticker": "AMD",
+          "weight_pct": 0.0
+        },
+        "reason": "weight_pct 0.0 out of range (0, 50]"
+      },
+      {
+        "date": "2026-12-24",
+        "raw": {
+          "action": "buy",
+          "ticker": "AMD",
+          "weight_pct": 0.0
+        },
+        "reason": "weight_pct 0.0 out of range (0, 50]"
+      },
+      {
+        "date": "2026-12-24",
+        "raw": {
+          "action": "buy",
+          "ticker": "AMD",
+          "weight_pct": 0.0
+        },
+        "reason": "weight_pct 0.0 out of range (0, 50]"
+      },
+      {
+        "date": "2026-12-24",
+        "raw": {
+          "action": "buy",
+          "ticker": "AMD",
+          "weight_pct": 0.0
+        },
+        "reason": "weight_pct 0.0 out of range (0, 50]"
+      },
+      {
+        "date": "2026-12-24",
+        "raw": {
+          "action": "buy",
+          "ticker": "AMD",
+          "weight_pct": 0.0
+        },
+        "reason": "weight_pct 0.0 out of range (0, 50]"
+      },
+      {
+        "date": "2026-12-24",
+        "raw": {
+          "action": "buy",
+          "ticker": "AMD",
+          "weight_pct": 0.0
+        },
+        "reason": "weight_pct 0.0 out of range (0, 50]"
+      },
+      {
+        "date": "2026-12-24",
+        "raw": {
+          "action": "buy",
+          "ticker": "AMD",
+          "weight_pct": 0.0
+        },
+        "reason": "weight_pct 0.0 out of range (0, 50]"
+      },
+      {
+        "date": "2026-12-24",
+        "raw": {
+          "action": "buy",
+          "ticker": "AMD",
+          "weight_pct": 0.0
+        },
+        "reason": "weight_pct 0.0 out of range (0, 50]"
+      },
+      {
+        "date": "2026-12-24",
+        "raw": {
+          "action": "buy",
+          "ticker": "AMD",
+          "weight_pct": 0.0
+        },
+        "reason": "weight_pct 0.0 out of range (0, 50]"
+      },
+      {
+        "date": "2026-12-24",
+        "raw": {
+          "action": "buy",
+          "ticker": "AMD",
+          "weight_pct": 0.0
+        },
+        "reason": "weight_pct 0.0 out of range (0, 50]"
+      },
+      {
+        "date": "2026-12-24",
+        "raw": {
+          "action": "buy",
+          "ticker": "AMD",
+          "weight_pct": 0.0
+        },
+        "reason": "weight_pct 0.0 out of range (0, 50]"
+      },
+      {
+        "date": "2026-12-24",
+        "raw": {
+          "action": "buy",
+          "ticker": "AMD",
+          "weight_pct": 0.0
+        },
+        "reason": "weight_pct 0.0 out of range (0, 50]"
+      },
+      {
+        "date": "2026-12-24",
+        "raw": {
+          "action": "buy",
+          "ticker": "AMD",
+          "weight_pct": 0.0
+        },
+        "reason": "weight_pct 0.0 out of range (0, 50]"
       }
     ],
     "trades": [
@@ -46061,6 +46613,33 @@
         "shares": 0.18345878345970346,
         "status": "filled",
         "ticker": "NFLX"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-24",
+        "fee": 0.0,
+        "price": 91.75,
+        "shares": 1.1684178185181202,
+        "status": "filled",
+        "ticker": "GM"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-24",
+        "fee": 1.4210854715202004e-14,
+        "price": 12.529999732971191,
+        "shares": 8.555653402525415,
+        "status": "filled",
+        "ticker": "F"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-24",
+        "fee": 0.0,
+        "price": 160.72000122070312,
+        "shares": 0.6670130290866889,
+        "status": "filled",
+        "ticker": "BA"
       }
     ]
   },
@@ -46517,6 +47096,10 @@
       },
       {
         "date": "2026-12-23",
+        "nav": 100000
+      },
+      {
+        "date": "2026-12-24",
         "nav": 100000
       }
     ],
@@ -47085,6 +47668,11 @@
       },
       {
         "date": "2026-12-23",
+        "raw": null,
+        "reason": "unparseable response: Error code: 404 - qwen/qwen-2.5-7b-instruct is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models"
+      },
+      {
+        "date": "2026-12-24",
         "raw": null,
         "reason": "unparseable response: Error code: 404 - qwen/qwen-2.5-7b-instruct is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models"
       }
