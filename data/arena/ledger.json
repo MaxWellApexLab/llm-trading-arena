@@ -466,6 +466,10 @@
       {
         "date": "2026-12-25",
         "nav": 100000
+      },
+      {
+        "date": "2026-12-26",
+        "nav": 100000
       }
     ],
     "pending_orders": [],
@@ -860,6 +864,11 @@
       },
       {
         "date": "2026-12-25",
+        "raw": null,
+        "reason": "unparseable response: Error code: 404 - Claude 3 Haiku was deprecated on Sep 10, 2026. We recommend migrating to Claude Haiku 4.5 (openrouter.ai/anthropic/claude-haiku-4.5)."
+      },
+      {
+        "date": "2026-12-26",
         "raw": null,
         "reason": "unparseable response: Error code: 404 - Claude 3 Haiku was deprecated on Sep 10, 2026. We recommend migrating to Claude Haiku 4.5 (openrouter.ai/anthropic/claude-haiku-4.5)."
       }
@@ -1894,7 +1903,7 @@
     ]
   },
   "deepseek": {
-    "cash": -173342.14001538066,
+    "cash": -205940.1070097681,
     "nav_history": [
       {
         "date": "2026-07-21",
@@ -2355,61 +2364,81 @@
       {
         "date": "2026-12-25",
         "nav": 65342.21133008678
+      },
+      {
+        "date": "2026-12-26",
+        "nav": 65901.74637826913
       }
     ],
     "pending_orders": [
       {
         "action": "sell",
-        "ticker": "ADBE",
-        "weight_pct": 12.5
+        "ticker": "BA",
+        "weight_pct": 3.0
+      },
+      {
+        "action": "sell",
+        "ticker": "F",
+        "weight_pct": 2.5
+      },
+      {
+        "action": "sell",
+        "ticker": "GM",
+        "weight_pct": 2.5
+      },
+      {
+        "action": "sell",
+        "ticker": "INTC",
+        "weight_pct": 3.0
       },
       {
         "action": "sell",
         "ticker": "PFE",
-        "weight_pct": 12.5
+        "weight_pct": 2.0
       },
       {
         "action": "buy",
-        "ticker": "CRM",
-        "weight_pct": 12.5
+        "ticker": "CHTR",
+        "weight_pct": 4.0
       },
       {
         "action": "buy",
-        "ticker": "NKE",
-        "weight_pct": 12.5
+        "ticker": "TMUS",
+        "weight_pct": 3.0
       },
       {
         "action": "buy",
-        "ticker": "TGT",
-        "weight_pct": 12.5
+        "ticker": "MA",
+        "weight_pct": 3.0
       },
       {
         "action": "buy",
-        "ticker": "ACN",
-        "weight_pct": 12.5
+        "ticker": "CSCO",
+        "weight_pct": 2.0
       },
       {
         "action": "buy",
-        "ticker": "MSFT",
-        "weight_pct": 12.5
-      },
-      {
-        "action": "buy",
-        "ticker": "JNJ",
-        "weight_pct": 12.5
+        "ticker": "ADBE",
+        "weight_pct": 1.0
       }
     ],
     "positions": {
-      "ADBE": 79.77678345891158,
+      "ACN": 36.1012295130986,
+      "ADBE": 40.39965027267263,
       "AMD": 76.29148618704474,
       "AVGO": 23.271928622105527,
       "BA": 75.66289665305621,
+      "CRM": 52.72362918054904,
       "F": 970.5140543971538,
       "GM": 432.95028899427035,
       "INTC": 603.0150598271209,
+      "JNJ": 31.710084624890484,
+      "MSFT": 17.51524194028921,
+      "NKE": 247.10405887544317,
       "NVDA": 275.20180077827695,
       "ORCL": 105.27257599215837,
-      "PFE": 639.238246105932,
+      "PFE": 331.71025559284317,
+      "TGT": 50.693530897391994,
       "TXN": 31.12644813428537
     },
     "rejected": [
@@ -10182,11 +10211,83 @@
         "shares": 31.12644813428537,
         "status": "filled",
         "ticker": "TXN"
+      },
+      {
+        "action": "sell",
+        "date": "2026-12-26",
+        "fee": 0.0,
+        "price": 206.9600067138672,
+        "shares": 39.37713318623895,
+        "status": "filled",
+        "ticker": "ADBE"
+      },
+      {
+        "action": "sell",
+        "date": "2026-12-26",
+        "fee": 0.0,
+        "price": 26.5,
+        "shares": 307.52799051308887,
+        "status": "filled",
+        "ticker": "PFE"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-26",
+        "fee": 0.0,
+        "price": 154.57000732421875,
+        "shares": 52.72362918054904,
+        "status": "filled",
+        "ticker": "CRM"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-26",
+        "fee": 0.0,
+        "price": 32.97999954223633,
+        "shares": 247.10405887544317,
+        "status": "filled",
+        "ticker": "NKE"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-26",
+        "fee": -9.094947017729282e-13,
+        "price": 160.75999450683594,
+        "shares": 50.693530897391994,
+        "status": "filled",
+        "ticker": "TGT"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-26",
+        "fee": -9.094947017729282e-13,
+        "price": 225.74000549316406,
+        "shares": 36.1012295130986,
+        "status": "filled",
+        "ticker": "ACN"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-26",
+        "fee": 9.094947017729282e-13,
+        "price": 465.2799987792969,
+        "shares": 17.51524194028921,
+        "status": "filled",
+        "ticker": "MSFT"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-26",
+        "fee": 0.0,
+        "price": 257.0,
+        "shares": 31.710084624890484,
+        "status": "filled",
+        "ticker": "JNJ"
       }
     ]
   },
   "gemini": {
-    "cash": -455866.1223831343,
+    "cash": -473880.8206074786,
     "liquidations": 1,
     "nav_history": [
       {
@@ -10652,119 +10753,83 @@
       {
         "date": "2026-12-25",
         "nav": 117018.30210105411
+      },
+      {
+        "date": "2026-12-26",
+        "nav": 122596.1740322623
       }
     ],
     "pending_orders": [
       {
-        "action": "sell",
-        "ticker": "NVDA",
-        "weight_pct": 10.0
-      },
-      {
-        "action": "sell",
-        "ticker": "AVGO",
-        "weight_pct": 7.0
-      },
-      {
-        "action": "sell",
-        "ticker": "AMD",
-        "weight_pct": 5.0
-      },
-      {
-        "action": "sell",
-        "ticker": "GE",
-        "weight_pct": 3.0
-      },
-      {
-        "action": "sell",
-        "ticker": "DIS",
-        "weight_pct": 3.0
-      },
-      {
-        "action": "sell",
-        "ticker": "CAT",
-        "weight_pct": 3.0
-      },
-      {
-        "action": "sell",
-        "ticker": "INTC",
-        "weight_pct": 3.0
-      },
-      {
-        "action": "sell",
+        "action": "buy",
         "ticker": "CHTR",
-        "weight_pct": 3.0
+        "weight_pct": 1.5
       },
       {
         "action": "buy",
-        "ticker": "GOOG",
-        "weight_pct": 5.0
+        "ticker": "KHC",
+        "weight_pct": 1.5
       },
       {
         "action": "buy",
-        "ticker": "GOOGL",
-        "weight_pct": 5.0
+        "ticker": "ADBE",
+        "weight_pct": 1.5
       },
       {
         "action": "buy",
-        "ticker": "MSFT",
-        "weight_pct": 5.0
+        "ticker": "TMUS",
+        "weight_pct": 1.5
       },
       {
         "action": "buy",
-        "ticker": "AAPL",
-        "weight_pct": 5.0
+        "ticker": "ORCL",
+        "weight_pct": 1.5
       },
       {
         "action": "buy",
-        "ticker": "AMZN",
-        "weight_pct": 5.0
-      },
-      {
-        "action": "buy",
-        "ticker": "UNH",
-        "weight_pct": 5.0
-      },
-      {
-        "action": "buy",
-        "ticker": "JPM",
-        "weight_pct": 5.0
-      },
-      {
-        "action": "buy",
-        "ticker": "BAC",
-        "weight_pct": 5.0
+        "ticker": "CRM",
+        "weight_pct": 1.5
       },
       {
         "action": "buy",
         "ticker": "MA",
-        "weight_pct": 5.0
+        "weight_pct": 1.5
       },
       {
         "action": "buy",
-        "ticker": "V",
-        "weight_pct": 5.0
+        "ticker": "CSCO",
+        "weight_pct": 1.5
+      },
+      {
+        "action": "buy",
+        "ticker": "INTC",
+        "weight_pct": 1.5
+      },
+      {
+        "action": "buy",
+        "ticker": "PEP",
+        "weight_pct": 1.5
       }
     ],
     "positions": {
-      "AAPL": 34.62309656420404,
+      "AAPL": 51.954286175408626,
       "ABBV": 21.27839667059873,
       "ABT": 62.378048669796534,
       "ACN": 102.02245588199956,
       "ADBE": 1.9814302059860238,
-      "AMD": 40.64702094652866,
+      "AMD": 28.36179349876117,
       "AMGN": 25.167619327557038,
-      "AMZN": 53.033389497554246,
-      "AVGO": 48.62162842670927,
+      "AMZN": 74.71346600852871,
+      "AVGO": 27.78087532569753,
       "AXP": 3.3768538090747056,
       "BA": 9.136038142020382,
-      "BAC": 26.38126662559661,
+      "BAC": 152.61934432430098,
       "BKNG": 65.76070862003661,
       "BLK": 0.9366918608603119,
       "BRK-B": 1.8081265082135014,
       "C": 9.40275915130162,
-      "CAT": 20.149784635854147,
-      "CHTR": 133.0670718485491,
+      "CAT": 14.058798237423069,
+      "CHTR": 113.18067608147085,
       "CL": 10.316147669253146,
       "CMCSA": 41.43164835776895,
       "COF": 5.993040435889759,
@@ -10775,31 +10840,30 @@
       "CVS": 12.423721077771754,
       "CVX": 17.121251658033234,
       "DHR": 6.380575064605853,
-      "DIS": 7.677749254026318,
       "DOW": 83.85957722028887,
       "DUK": 7.854385247153272,
       "F": 57.71287668528795,
       "FDX": 3.405678954440412,
       "GD": 2.708459117352163,
-      "GE": 11.030165684961583,
+      "GE": 1.0071896933075877,
       "GILD": 16.379956060890297,
       "GM": 6.504417044246695,
-      "GOOG": 105.97575951555952,
-      "GOOGL": 104.51268647164532,
+      "GOOG": 126.70777632703303,
+      "GOOGL": 124.94030188810864,
       "GS": 1.2910894815683889,
       "HD": 2.9246781875405516,
       "HON": 75.50415172902684,
       "IBM": 54.55050254815548,
-      "INTC": 152.8260887618398,
+      "INTC": 90.80925316928014,
       "JNJ": 3.949757607392602,
-      "JPM": 3.958642273238101,
+      "JPM": 23.131319687574774,
       "KHC": 413.0173607582257,
       "KO": 10.71714429795931,
       "LIN": 2.0000756573405267,
       "LLY": 6.015618189973855,
       "LMT": 1.6566444987379907,
       "LOW": 4.3863865687977,
-      "MA": 1.5444780130013809,
+      "MA": 10.35599897507341,
       "MCD": 3.5661203722656603,
       "MDLZ": 15.480500495721166,
       "MDT": 11.349604176741844,
@@ -10807,9 +10871,9 @@
       "META": 16.376815034593083,
       "MO": 13.15632338530897,
       "MS": 6.320691283794783,
-      "MSFT": 91.66201512327694,
+      "MSFT": 104.46000753541932,
       "NEE": 12.269398624479381,
-      "NVDA": 177.7817986336691,
+      "NVDA": 92.72752478416862,
       "ORCL": 154.57319837105823,
       "PEP": 33.624434382874384,
       "PG": 5.844987508594052,
@@ -10825,11 +10889,11 @@
       "TMO": 17.946699670775992,
       "TSLA": 8.540415443768834,
       "TXN": 83.73195339122319,
-      "UNH": 98.95229301814278,
+      "UNH": 116.09389532742895,
       "UNP": 3.571127309363118,
       "UPS": 9.322629314407227,
       "USB": 19.195820971243283,
-      "V": 2.3893342899074033,
+      "V": 15.845257979430723,
       "WFC": 13.377757667984458,
       "WMT": 8.151418406993171,
       "XOM": 20.940062965184335
@@ -16417,6 +16481,789 @@
           "action": "sell",
           "ticker": "EMR",
           "weight_pct": 3.0
+        },
+        "reason": "cannot short EMR (long_only)"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "AAPL",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "MSFT",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "GOOG",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "GOOGL",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "AMZN",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "NVDA",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "AVGO",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "TSLA",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "META",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "UNH",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "JPM",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "BAC",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "WFC",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "V",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "MA",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "AMD",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "QCOM",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "TXN",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "INTC",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "CSCO",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "ACN",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "HON",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "IBM",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "CAT",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "XOM",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "CVX",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "COP",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "ABBV",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "AMGN",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "JNJ",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "LLY",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "MRK",
+          "weight_pct": -1.5
+        },
+        "reason": "cannot short MRK (long_only)"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "PFE",
+          "weight_pct": -1.5
+        },
+        "reason": "cannot short PFE (long_only)"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "BMY",
+          "weight_pct": -1.5
+        },
+        "reason": "cannot short BMY (long_only)"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "MO",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "PM",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "KO",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "PEP",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "PG",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "TGT",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "WMT",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "COST",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "MCD",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "SBUX",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "CMCSA",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "CHTR",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "DIS",
+          "weight_pct": -1.5
+        },
+        "reason": "cannot short DIS (long_only)"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "BA",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "LMT",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "GD",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "RTX",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "GE",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "DHR",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "TMO",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "ABT",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "MDLZ",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "CL",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "MDT",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "DUK",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "SO",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "NEE",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "BKNG",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "AXP",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "MS",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "GS",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "BLK",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "BRK-B",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "C",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "SPG",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "MET",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "COF",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "USB",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "FDX",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "UPS",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "UNP",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "SCHW",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "T",
+          "weight_pct": -1.5
+        },
+        "reason": "cannot short T (long_only)"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "VZ",
+          "weight_pct": -1.5
+        },
+        "reason": "cannot short VZ (long_only)"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "TMUS",
+          "weight_pct": -1.5
+        },
+        "reason": "cannot short TMUS (long_only)"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "NFLX",
+          "weight_pct": -1.5
+        },
+        "reason": "cannot short NFLX (long_only)"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "PYPL",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "HD",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "LOW",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "NKE",
+          "weight_pct": -1.5
+        },
+        "reason": "cannot short NKE (long_only)"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "CVS",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "LIN",
+          "weight_pct": -1.5
+        },
+        "reason": "invalid sell weight_pct -1.5"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell",
+          "ticker": "EMR",
+          "weight_pct": -1.5
         },
         "reason": "cannot short EMR (long_only)"
       }
@@ -30443,6 +31290,168 @@
         "shares": 4.991608989873522,
         "status": "filled",
         "ticker": "ACN"
+      },
+      {
+        "action": "sell",
+        "date": "2026-12-26",
+        "fee": 0.0,
+        "price": 140.02000427246094,
+        "shares": 85.05427384950048,
+        "status": "filled",
+        "ticker": "NVDA"
+      },
+      {
+        "action": "sell",
+        "date": "2026-12-26",
+        "fee": 0.0,
+        "price": 400.010009765625,
+        "shares": 20.840753101011742,
+        "status": "filled",
+        "ticker": "AVGO"
+      },
+      {
+        "action": "sell",
+        "date": "2026-12-26",
+        "fee": 0.0,
+        "price": 484.70001220703125,
+        "shares": 12.285227447767493,
+        "status": "filled",
+        "ticker": "AMD"
+      },
+      {
+        "action": "sell",
+        "date": "2026-12-26",
+        "fee": 0.0,
+        "price": 356.4599914550781,
+        "shares": 10.022975991653995,
+        "status": "filled",
+        "ticker": "GE"
+      },
+      {
+        "action": "sell",
+        "date": "2026-12-26",
+        "fee": 0.0,
+        "price": 135.47999572753906,
+        "shares": 7.677749254026318,
+        "status": "filled",
+        "ticker": "DIS"
+      },
+      {
+        "action": "sell",
+        "date": "2026-12-26",
+        "fee": 0.0,
+        "price": 586.5700073242188,
+        "shares": 6.090986398431077,
+        "status": "filled",
+        "ticker": "CAT"
+      },
+      {
+        "action": "sell",
+        "date": "2026-12-26",
+        "fee": 0.0,
+        "price": 57.61000061035156,
+        "shares": 62.016835592559666,
+        "status": "filled",
+        "ticker": "INTC"
+      },
+      {
+        "action": "sell",
+        "date": "2026-12-26",
+        "fee": 0.0,
+        "price": 179.66000366210938,
+        "shares": 19.88639576707824,
+        "status": "filled",
+        "ticker": "CHTR"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-26",
+        "fee": 0.0,
+        "price": 287.2200012207031,
+        "shares": 20.73201681147351,
+        "status": "filled",
+        "ticker": "GOOG"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-26",
+        "fee": 0.0,
+        "price": 291.5,
+        "shares": 20.42761541646331,
+        "status": "filled",
+        "ticker": "GOOGL"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-26",
+        "fee": 0.0,
+        "price": 465.2799987792969,
+        "shares": 12.797992412142383,
+        "status": "filled",
+        "ticker": "MSFT"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-26",
+        "fee": 9.094947017729282e-13,
+        "price": 343.5799865722656,
+        "shares": 17.331189611204586,
+        "status": "filled",
+        "ticker": "AAPL"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-26",
+        "fee": 0.0,
+        "price": 274.6600036621094,
+        "shares": 21.68007651097447,
+        "status": "filled",
+        "ticker": "AMZN"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-26",
+        "fee": 0.0,
+        "price": 347.3800048828125,
+        "shares": 17.141602309286174,
+        "status": "filled",
+        "ticker": "UNH"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-26",
+        "fee": 0.0,
+        "price": 310.5799865722656,
+        "shares": 19.172677414336672,
+        "status": "filled",
+        "ticker": "JPM"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-26",
+        "fee": 0.0,
+        "price": 47.16999816894531,
+        "shares": 126.23807769870437,
+        "status": "filled",
+        "ticker": "BAC"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-26",
+        "fee": 9.094947017729282e-13,
+        "price": 675.780029296875,
+        "shares": 8.811520962072029,
+        "status": "filled",
+        "ticker": "MA"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-26",
+        "fee": 0.0,
+        "price": 442.5299987792969,
+        "shares": 13.45592368952332,
+        "status": "filled",
+        "ticker": "V"
       }
     ]
   },
@@ -30908,6 +31917,10 @@
       {
         "date": "2026-12-25",
         "nav": 115709.07022221322
+      },
+      {
+        "date": "2026-12-26",
+        "nav": 120491.566262367
       }
     ],
     "pending_orders": [],
@@ -32470,6 +33483,11 @@
       },
       {
         "date": "2026-12-25",
+        "raw": null,
+        "reason": "unparseable response: Error code: 404 - This model is unavailable for free. The paid version is available now - use this slug instead: openai/gpt-oss-20b"
+      },
+      {
+        "date": "2026-12-26",
         "raw": null,
         "reason": "unparseable response: Error code: 404 - This model is unavailable for free. The paid version is available now - use this slug instead: openai/gpt-oss-20b"
       }
@@ -34257,6 +35275,10 @@
       {
         "date": "2026-12-25",
         "nav": 100000
+      },
+      {
+        "date": "2026-12-26",
+        "nav": 100000
       }
     ],
     "pending_orders": [],
@@ -34661,12 +35683,17 @@
         "date": "2026-12-25",
         "raw": null,
         "reason": "unparseable response: Error code: 404 - This model is unavailable for free. The paid version is available now - use this slug instead: openai/gpt-oss-20b"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": null,
+        "reason": "unparseable response: Error code: 404 - This model is unavailable for free. The paid version is available now - use this slug instead: openai/gpt-oss-20b"
       }
     ],
     "trades": []
   },
   "llama": {
-    "cash": -466291.91601955285,
+    "cash": -506939.5158473876,
     "nav_history": [
       {
         "date": "2026-07-21",
@@ -35127,101 +36154,87 @@
       {
         "date": "2026-12-25",
         "nav": 113521.7053375903
+      },
+      {
+        "date": "2026-12-26",
+        "nav": 117941.42512918299
       }
     ],
     "pending_orders": [
       {
         "action": "buy",
-        "ticker": "NVDA",
-        "weight_pct": 5.0
+        "ticker": "CHTR",
+        "weight_pct": 0.05
       },
       {
         "action": "buy",
-        "ticker": "AVGO",
-        "weight_pct": 4.75
+        "ticker": "KHC",
+        "weight_pct": 0.05
       },
       {
         "action": "buy",
-        "ticker": "AMD",
-        "weight_pct": 4.5
+        "ticker": "ADBE",
+        "weight_pct": 0.05
       },
       {
         "action": "buy",
-        "ticker": "NFLX",
-        "weight_pct": 4.25
+        "ticker": "TMUS",
+        "weight_pct": 0.05
       },
       {
         "action": "buy",
-        "ticker": "GE",
-        "weight_pct": 4.0
+        "ticker": "ORCL",
+        "weight_pct": 0.05
       },
       {
         "action": "buy",
-        "ticker": "DIS",
-        "weight_pct": 3.75
+        "ticker": "CRM",
+        "weight_pct": 0.05
       },
       {
         "action": "buy",
-        "ticker": "CAT",
-        "weight_pct": 3.5
+        "ticker": "MA",
+        "weight_pct": 0.05
+      },
+      {
+        "action": "buy",
+        "ticker": "CSCO",
+        "weight_pct": 0.05
       },
       {
         "action": "buy",
         "ticker": "INTC",
-        "weight_pct": 3.25
-      },
-      {
-        "action": "buy",
-        "ticker": "CHTR",
-        "weight_pct": 3.0
-      },
-      {
-        "action": "buy",
-        "ticker": "EMR",
-        "weight_pct": 2.75
-      },
-      {
-        "action": "sell",
-        "ticker": "T",
-        "weight_pct": 1.5
-      },
-      {
-        "action": "sell",
-        "ticker": "KHC",
-        "weight_pct": 1.25
-      },
-      {
-        "action": "sell",
-        "ticker": "SO",
-        "weight_pct": 1.0
+        "weight_pct": 0.05
       }
     ],
     "positions": {
       "ACN": 62.284607474397816,
       "ADBE": 59.001799000381084,
       "AIG": 0.6078037066075267,
-      "AMD": 70.48986143386145,
+      "AMD": 81.27203565760011,
       "AMGN": 11.80601961767901,
       "AMT": 10.71692709593701,
       "AMZN": 38.54782661705905,
-      "AVGO": 81.10454936938864,
+      "AVGO": 94.89535420416499,
       "AXP": 17.354521614199612,
       "BA": 0.6670130290866889,
       "BAC": 54.35160969327875,
       "BKNG": 10.969669581429716,
       "BLK": 1.4540863365093095,
       "BMY": 86.87268266001318,
-      "CAT": 19.1044109927161,
-      "CHTR": 122.94119227059396,
+      "CAT": 26.03412088587252,
+      "CHTR": 142.33382231748834,
       "CMCSA": 102.15658360605438,
       "COF": 0.5244290683191098,
       "COP": 57.50573852335176,
       "COST": 2.6571239268806193,
       "CRM": 85.95858857560195,
       "CSCO": 139.6383025810987,
+      "DIS": 32.14570504055942,
       "DOW": 193.29043538165897,
+      "EMR": 19.39125710777261,
       "F": 9.029856805331999,
-      "GE": 0.11280159153543678,
+      "GE": 13.144951318524924,
       "GILD": 0.6208943511215845,
       "GM": 51.4990974798335,
       "GOOGL": 0.03309826487699331,
@@ -35229,10 +36242,10 @@
       "HD": 15.501120767872868,
       "HON": 11.793762688899767,
       "IBM": 12.875807967389422,
-      "INTC": 68.59941652049525,
+      "INTC": 134.1161661130135,
       "JNJ": 9.898630421130038,
       "JPM": 8.315469530417092,
-      "KHC": 114.2611985956395,
+      "KHC": 53.54601653308647,
       "KO": 28.79684794905383,
       "LIN": 6.970656138249684,
       "LLY": 3.8853346922116474,
@@ -35244,9 +36257,9 @@
       "META": 7.4636977986866855,
       "MMM": 11.254188623789892,
       "MSFT": 67.67894512073619,
-      "NFLX": 0.6615708040441567,
+      "NFLX": 76.27094689765352,
       "NKE": 160.370384018338,
-      "NVDA": 93.18750636119725,
+      "NVDA": 134.658723317495,
       "ORCL": 63.99501652352616,
       "PEP": 17.339683255287756,
       "PG": 16.57055257630234,
@@ -35256,9 +36269,9 @@
       "RTX": 13.226470247937428,
       "SBUX": 55.27414760728151,
       "SCHW": 27.69666894991058,
-      "SO": 25.602600361432838,
+      "SO": 13.181637847197623,
       "SPG": 10.29438248093659,
-      "T": 554.8149036660158,
+      "T": 482.94856665816144,
       "TGT": 14.8002238118773,
       "TMO": 16.117200357393738,
       "TMUS": 63.395404757165565,
@@ -37811,6 +38824,15 @@
           "weight_pct": 1.75
         },
         "reason": "cannot short DUK (long_only)"
+      },
+      {
+        "date": "2026-12-26",
+        "raw": {
+          "action": "sell short",
+          "ticker": "PEP",
+          "weight_pct": 0.05
+        },
+        "reason": "unknown action 'sell short'"
       }
     ],
     "trades": [
@@ -47038,6 +48060,123 @@
         "shares": 0.10345700360904052,
         "status": "filled",
         "ticker": "AMD"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-26",
+        "fee": 9.094947017729282e-13,
+        "price": 140.02000427246094,
+        "shares": 41.47121695629774,
+        "status": "filled",
+        "ticker": "NVDA"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-26",
+        "fee": 0.0,
+        "price": 400.010009765625,
+        "shares": 13.790804834776349,
+        "status": "filled",
+        "ticker": "AVGO"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-26",
+        "fee": 0.0,
+        "price": 484.70001220703125,
+        "shares": 10.782174223738663,
+        "status": "filled",
+        "ticker": "AMD"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-26",
+        "fee": 0.0,
+        "price": 65.27999877929688,
+        "shares": 75.60937609360936,
+        "status": "filled",
+        "ticker": "NFLX"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-26",
+        "fee": 0.0,
+        "price": 356.4599914550781,
+        "shares": 13.032149726989488,
+        "status": "filled",
+        "ticker": "GE"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-26",
+        "fee": -9.094947017729282e-13,
+        "price": 135.47999572753906,
+        "shares": 32.14570504055942,
+        "status": "filled",
+        "ticker": "DIS"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-26",
+        "fee": 0.0,
+        "price": 586.5700073242188,
+        "shares": 6.929709893156422,
+        "status": "filled",
+        "ticker": "CAT"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-26",
+        "fee": -4.547473508864641e-13,
+        "price": 57.61000061035156,
+        "shares": 65.51674959251822,
+        "status": "filled",
+        "ticker": "INTC"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-26",
+        "fee": 0.0,
+        "price": 179.66000366210938,
+        "shares": 19.39263004689439,
+        "status": "filled",
+        "ticker": "CHTR"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-26",
+        "fee": 0.0,
+        "price": 164.6999969482422,
+        "shares": 19.39125710777261,
+        "status": "filled",
+        "ticker": "EMR"
+      },
+      {
+        "action": "sell",
+        "date": "2026-12-26",
+        "fee": 0.0,
+        "price": 24.239999771118164,
+        "shares": 71.8663370078543,
+        "status": "filled",
+        "ticker": "T"
+      },
+      {
+        "action": "sell",
+        "date": "2026-12-26",
+        "fee": 0.0,
+        "price": 23.90999984741211,
+        "shares": 60.715182062553026,
+        "status": "filled",
+        "ticker": "KHC"
+      },
+      {
+        "action": "sell",
+        "date": "2026-12-26",
+        "fee": 0.0,
+        "price": 93.5,
+        "shares": 12.420962514235216,
+        "status": "filled",
+        "ticker": "SO"
       }
     ]
   },
@@ -47502,6 +48641,10 @@
       },
       {
         "date": "2026-12-25",
+        "nav": 100000
+      },
+      {
+        "date": "2026-12-26",
         "nav": 100000
       }
     ],
@@ -48080,6 +49223,11 @@
       },
       {
         "date": "2026-12-25",
+        "raw": null,
+        "reason": "unparseable response: Error code: 404 - qwen/qwen-2.5-7b-instruct is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models"
+      },
+      {
+        "date": "2026-12-26",
         "raw": null,
         "reason": "unparseable response: Error code: 404 - qwen/qwen-2.5-7b-instruct is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models"
       }
