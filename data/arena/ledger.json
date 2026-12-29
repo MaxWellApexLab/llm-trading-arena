@@ -470,6 +470,10 @@
       {
         "date": "2026-12-26",
         "nav": 100000
+      },
+      {
+        "date": "2026-12-29",
+        "nav": 100000
       }
     ],
     "pending_orders": [],
@@ -869,6 +873,11 @@
       },
       {
         "date": "2026-12-26",
+        "raw": null,
+        "reason": "unparseable response: Error code: 404 - Claude 3 Haiku was deprecated on Sep 10, 2026. We recommend migrating to Claude Haiku 4.5 (openrouter.ai/anthropic/claude-haiku-4.5)."
+      },
+      {
+        "date": "2026-12-29",
         "raw": null,
         "reason": "unparseable response: Error code: 404 - Claude 3 Haiku was deprecated on Sep 10, 2026. We recommend migrating to Claude Haiku 4.5 (openrouter.ai/anthropic/claude-haiku-4.5)."
       }
@@ -1903,7 +1912,7 @@
     ]
   },
   "deepseek": {
-    "cash": -205940.1070097681,
+    "cash": -205392.51100766598,
     "nav_history": [
       {
         "date": "2026-07-21",
@@ -2368,58 +2377,62 @@
       {
         "date": "2026-12-26",
         "nav": 65901.74637826913
+      },
+      {
+        "date": "2026-12-29",
+        "nav": 58100.87876138734
       }
     ],
     "pending_orders": [
       {
         "action": "sell",
-        "ticker": "BA",
-        "weight_pct": 3.0
-      },
-      {
-        "action": "sell",
-        "ticker": "F",
-        "weight_pct": 2.5
+        "ticker": "NVDA",
+        "weight_pct": 4.87
       },
       {
         "action": "sell",
         "ticker": "GM",
-        "weight_pct": 2.5
+        "weight_pct": 3.48
+      },
+      {
+        "action": "sell",
+        "ticker": "AMD",
+        "weight_pct": 2.16
       },
       {
         "action": "sell",
         "ticker": "INTC",
-        "weight_pct": 3.0
+        "weight_pct": 7.81
       },
       {
         "action": "sell",
-        "ticker": "PFE",
+        "ticker": "TGT",
+        "weight_pct": 2.0
+      },
+      {
+        "action": "sell",
+        "ticker": "AVGO",
         "weight_pct": 2.0
       },
       {
         "action": "buy",
-        "ticker": "CHTR",
-        "weight_pct": 4.0
+        "ticker": "TSLA",
+        "weight_pct": 5.0
       },
       {
         "action": "buy",
-        "ticker": "TMUS",
+        "ticker": "NFLX",
+        "weight_pct": 5.0
+      },
+      {
+        "action": "buy",
+        "ticker": "ORCL",
         "weight_pct": 3.0
       },
       {
         "action": "buy",
-        "ticker": "MA",
-        "weight_pct": 3.0
-      },
-      {
-        "action": "buy",
-        "ticker": "CSCO",
+        "ticker": "F",
         "weight_pct": 2.0
-      },
-      {
-        "action": "buy",
-        "ticker": "ADBE",
-        "weight_pct": 1.0
       }
     ],
     "positions": {
@@ -2427,18 +2440,22 @@
       "ADBE": 40.39965027267263,
       "AMD": 76.29148618704474,
       "AVGO": 23.271928622105527,
-      "BA": 75.66289665305621,
+      "BA": 65.51596602774141,
+      "CHTR": 11.815643277134077,
       "CRM": 52.72362918054904,
-      "F": 970.5140543971538,
-      "GM": 432.95028899427035,
-      "INTC": 603.0150598271209,
+      "CSCO": 8.214145272360263,
+      "F": 862.2078860370701,
+      "GM": 417.9886495925717,
+      "INTC": 573.6743211763072,
       "JNJ": 31.710084624890484,
+      "MA": 2.3998072246016147,
       "MSFT": 17.51524194028921,
       "NKE": 247.10405887544317,
       "NVDA": 275.20180077827695,
       "ORCL": 105.27257599215837,
-      "PFE": 331.71025559284317,
+      "PFE": 290.61487023145526,
       "TGT": 50.693530897391994,
+      "TMUS": 9.49588442951742,
       "TXN": 31.12644813428537
     },
     "rejected": [
@@ -3243,6 +3260,15 @@
           "weight_pct": 0
         },
         "reason": "invalid sell weight_pct 0.0"
+      },
+      {
+        "date": "2026-12-29",
+        "raw": {
+          "action": "buy",
+          "ticker": "ADBE",
+          "weight_pct": 1.0
+        },
+        "reason": "no open price for ADBE"
       }
     ],
     "trades": [
@@ -10283,11 +10309,92 @@
         "shares": 31.710084624890484,
         "status": "filled",
         "ticker": "JNJ"
+      },
+      {
+        "action": "sell",
+        "date": "2026-12-29",
+        "fee": 0.0,
+        "price": 161.89999389648438,
+        "shares": 10.146930625314791,
+        "status": "filled",
+        "ticker": "BA"
+      },
+      {
+        "action": "sell",
+        "date": "2026-12-29",
+        "fee": 0.0,
+        "price": 12.640000343322754,
+        "shares": 108.30616836008366,
+        "status": "filled",
+        "ticker": "F"
+      },
+      {
+        "action": "sell",
+        "date": "2026-12-29",
+        "fee": 0.0,
+        "price": 91.5,
+        "shares": 14.961639401698676,
+        "status": "filled",
+        "ticker": "GM"
+      },
+      {
+        "action": "sell",
+        "date": "2026-12-29",
+        "fee": 0.0,
+        "price": 55.9900016784668,
+        "shares": 29.340738650813687,
+        "status": "filled",
+        "ticker": "INTC"
+      },
+      {
+        "action": "sell",
+        "date": "2026-12-29",
+        "fee": 0.0,
+        "price": 26.649999618530273,
+        "shares": 41.09538536138793,
+        "status": "filled",
+        "ticker": "PFE"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-29",
+        "fee": 0.0,
+        "price": 185.3800048828125,
+        "shares": 11.815643277134077,
+        "status": "filled",
+        "ticker": "CHTR"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-29",
+        "fee": 0.0,
+        "price": 173.0,
+        "shares": 9.49588442951742,
+        "status": "filled",
+        "ticker": "TMUS"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-29",
+        "fee": 0.0,
+        "price": 684.5499877929688,
+        "shares": 2.3998072246016147,
+        "status": "filled",
+        "ticker": "MA"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-29",
+        "fee": 0.0,
+        "price": 133.3300018310547,
+        "shares": 8.214145272360263,
+        "status": "filled",
+        "ticker": "CSCO"
       }
     ]
   },
   "gemini": {
-    "cash": -473880.8206074786,
+    "cash": -490031.2865414224,
     "liquidations": 1,
     "nav_history": [
       {
@@ -10757,58 +10864,57 @@
       {
         "date": "2026-12-26",
         "nav": 122596.1740322623
+      },
+      {
+        "date": "2026-12-29",
+        "nav": 121577.94965154032
       }
     ],
     "pending_orders": [
       {
         "action": "buy",
-        "ticker": "CHTR",
-        "weight_pct": 1.5
-      },
-      {
-        "action": "buy",
-        "ticker": "KHC",
-        "weight_pct": 1.5
-      },
-      {
-        "action": "buy",
-        "ticker": "ADBE",
-        "weight_pct": 1.5
-      },
-      {
-        "action": "buy",
-        "ticker": "TMUS",
-        "weight_pct": 1.5
-      },
-      {
-        "action": "buy",
-        "ticker": "ORCL",
-        "weight_pct": 1.5
-      },
-      {
-        "action": "buy",
-        "ticker": "CRM",
-        "weight_pct": 1.5
-      },
-      {
-        "action": "buy",
-        "ticker": "MA",
-        "weight_pct": 1.5
-      },
-      {
-        "action": "buy",
-        "ticker": "CSCO",
-        "weight_pct": 1.5
-      },
-      {
-        "action": "buy",
         "ticker": "INTC",
+        "weight_pct": 3.0
+      },
+      {
+        "action": "buy",
+        "ticker": "TGT",
+        "weight_pct": 2.5
+      },
+      {
+        "action": "buy",
+        "ticker": "DOW",
+        "weight_pct": 2.0
+      },
+      {
+        "action": "sell",
+        "ticker": "TSLA",
+        "weight_pct": 0.5
+      },
+      {
+        "action": "sell",
+        "ticker": "ORCL",
+        "weight_pct": 1.0
+      },
+      {
+        "action": "buy",
+        "ticker": "CVX",
+        "weight_pct": 1.0
+      },
+      {
+        "action": "buy",
+        "ticker": "F",
         "weight_pct": 1.5
       },
       {
         "action": "buy",
-        "ticker": "PEP",
-        "weight_pct": 1.5
+        "ticker": "AVGO",
+        "weight_pct": 1.0
+      },
+      {
+        "action": "buy",
+        "ticker": "FDX",
+        "weight_pct": 1.0
       }
     ],
     "positions": {
@@ -10829,14 +10935,14 @@
       "BRK-B": 1.8081265082135014,
       "C": 9.40275915130162,
       "CAT": 14.058798237423069,
-      "CHTR": 113.18067608147085,
+      "CHTR": 122.86077192577191,
       "CL": 10.316147669253146,
       "CMCSA": 41.43164835776895,
       "COF": 5.993040435889759,
       "COP": 24.550380352966535,
       "COST": 0.9513189774248554,
-      "CRM": 18.432312376813126,
-      "CSCO": 93.95991194712248,
+      "CRM": 29.994788215527674,
+      "CSCO": 107.41896985035768,
       "CVS": 12.423721077771754,
       "CVX": 17.121251658033234,
       "DHR": 6.380575064605853,
@@ -10854,16 +10960,16 @@
       "HD": 2.9246781875405516,
       "HON": 75.50415172902684,
       "IBM": 54.55050254815548,
-      "INTC": 90.80925316928014,
+      "INTC": 122.85955074183346,
       "JNJ": 3.949757607392602,
       "JPM": 23.131319687574774,
-      "KHC": 413.0173607582257,
+      "KHC": 486.18744201387483,
       "KO": 10.71714429795931,
       "LIN": 2.0000756573405267,
       "LLY": 6.015618189973855,
       "LMT": 1.6566444987379907,
       "LOW": 4.3863865687977,
-      "MA": 10.35599897507341,
+      "MA": 12.977423629054034,
       "MCD": 3.5661203722656603,
       "MDLZ": 15.480500495721166,
       "MDT": 11.349604176741844,
@@ -10874,8 +10980,8 @@
       "MSFT": 104.46000753541932,
       "NEE": 12.269398624479381,
       "NVDA": 92.72752478416862,
-      "ORCL": 154.57319837105823,
-      "PEP": 33.624434382874384,
+      "ORCL": 169.89767521363652,
+      "PEP": 46.279555513073646,
       "PG": 5.844987508594052,
       "PM": 5.576510073785165,
       "PYPL": 18.626483547622172,
@@ -10887,6 +10993,7 @@
       "SPG": 4.496700603208371,
       "TGT": 4.057424698217144,
       "TMO": 17.946699670775992,
+      "TMUS": 10.372810490651004,
       "TSLA": 8.540415443768834,
       "TXN": 83.73195339122319,
       "UNH": 116.09389532742895,
@@ -17266,6 +17373,24 @@
           "weight_pct": -1.5
         },
         "reason": "cannot short EMR (long_only)"
+      },
+      {
+        "date": "2026-12-29",
+        "raw": {
+          "action": "buy",
+          "ticker": "ADBE",
+          "weight_pct": 1.5
+        },
+        "reason": "no open price for ADBE"
+      },
+      {
+        "date": "2026-12-29",
+        "raw": {
+          "action": "sell",
+          "ticker": "NFLX",
+          "weight_pct": 1.0
+        },
+        "reason": "cannot short NFLX (long_only)"
       }
     ],
     "trades": [
@@ -31452,6 +31577,87 @@
         "shares": 13.45592368952332,
         "status": "filled",
         "ticker": "V"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-29",
+        "fee": 0.0,
+        "price": 185.3800048828125,
+        "shares": 9.68009584430106,
+        "status": "filled",
+        "ticker": "CHTR"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-29",
+        "fee": 0.0,
+        "price": 24.524999618530273,
+        "shares": 73.17008125564908,
+        "status": "filled",
+        "ticker": "KHC"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-29",
+        "fee": 0.0,
+        "price": 173.0,
+        "shares": 10.372810490651004,
+        "status": "filled",
+        "ticker": "TMUS"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-29",
+        "fee": 0.0,
+        "price": 117.0999984741211,
+        "shares": 15.324476842578298,
+        "status": "filled",
+        "ticker": "ORCL"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-29",
+        "fee": 0.0,
+        "price": 155.1999969482422,
+        "shares": 11.562475838714548,
+        "status": "filled",
+        "ticker": "CRM"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-29",
+        "fee": -2.2737367544323206e-13,
+        "price": 684.5499877929688,
+        "shares": 2.621424653980623,
+        "status": "filled",
+        "ticker": "MA"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-29",
+        "fee": 0.0,
+        "price": 133.3300018310547,
+        "shares": 13.459057903235212,
+        "status": "filled",
+        "ticker": "CSCO"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-29",
+        "fee": 0.0,
+        "price": 55.9900016784668,
+        "shares": 32.050297572553326,
+        "status": "filled",
+        "ticker": "INTC"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-29",
+        "fee": 0.0,
+        "price": 141.8000030517578,
+        "shares": 12.655121130199262,
+        "status": "filled",
+        "ticker": "PEP"
       }
     ]
   },
@@ -31921,6 +32127,10 @@
       {
         "date": "2026-12-26",
         "nav": 120491.566262367
+      },
+      {
+        "date": "2026-12-29",
+        "nav": 102846.4433230168
       }
     ],
     "pending_orders": [],
@@ -33488,6 +33698,11 @@
       },
       {
         "date": "2026-12-26",
+        "raw": null,
+        "reason": "unparseable response: Error code: 404 - This model is unavailable for free. The paid version is available now - use this slug instead: openai/gpt-oss-20b"
+      },
+      {
+        "date": "2026-12-29",
         "raw": null,
         "reason": "unparseable response: Error code: 404 - This model is unavailable for free. The paid version is available now - use this slug instead: openai/gpt-oss-20b"
       }
@@ -35279,6 +35494,10 @@
       {
         "date": "2026-12-26",
         "nav": 100000
+      },
+      {
+        "date": "2026-12-29",
+        "nav": 100000
       }
     ],
     "pending_orders": [],
@@ -35688,12 +35907,17 @@
         "date": "2026-12-26",
         "raw": null,
         "reason": "unparseable response: Error code: 404 - This model is unavailable for free. The paid version is available now - use this slug instead: openai/gpt-oss-20b"
+      },
+      {
+        "date": "2026-12-29",
+        "raw": null,
+        "reason": "unparseable response: Error code: 404 - This model is unavailable for free. The paid version is available now - use this slug instead: openai/gpt-oss-20b"
       }
     ],
     "trades": []
   },
   "llama": {
-    "cash": -506939.5158473876,
+    "cash": -507350.4304535951,
     "nav_history": [
       {
         "date": "2026-07-21",
@@ -36158,53 +36382,27 @@
       {
         "date": "2026-12-26",
         "nav": 117941.42512918299
+      },
+      {
+        "date": "2026-12-29",
+        "nav": 104744.09748194064
       }
     ],
     "pending_orders": [
       {
-        "action": "buy",
-        "ticker": "CHTR",
-        "weight_pct": 0.05
+        "action": "sell",
+        "ticker": "TSLA",
+        "weight_pct": 0.1
       },
       {
-        "action": "buy",
-        "ticker": "KHC",
-        "weight_pct": 0.05
-      },
-      {
-        "action": "buy",
-        "ticker": "ADBE",
-        "weight_pct": 0.05
-      },
-      {
-        "action": "buy",
-        "ticker": "TMUS",
-        "weight_pct": 0.05
-      },
-      {
-        "action": "buy",
+        "action": "sell",
         "ticker": "ORCL",
-        "weight_pct": 0.05
+        "weight_pct": 0.1
       },
       {
         "action": "buy",
-        "ticker": "CRM",
-        "weight_pct": 0.05
-      },
-      {
-        "action": "buy",
-        "ticker": "MA",
-        "weight_pct": 0.05
-      },
-      {
-        "action": "buy",
-        "ticker": "CSCO",
-        "weight_pct": 0.05
-      },
-      {
-        "action": "buy",
-        "ticker": "INTC",
-        "weight_pct": 0.05
+        "ticker": "DOW",
+        "weight_pct": 0.1
       }
     ],
     "positions": {
@@ -36223,13 +36421,13 @@
       "BLK": 1.4540863365093095,
       "BMY": 86.87268266001318,
       "CAT": 26.03412088587252,
-      "CHTR": 142.33382231748834,
+      "CHTR": 142.61089818555948,
       "CMCSA": 102.15658360605438,
       "COF": 0.5244290683191098,
       "COP": 57.50573852335176,
       "COST": 2.6571239268806193,
-      "CRM": 85.95858857560195,
-      "CSCO": 139.6383025810987,
+      "CRM": 86.28954428942882,
+      "CSCO": 140.02354465017945,
       "DIS": 32.14570504055942,
       "DOW": 193.29043538165897,
       "EMR": 19.39125710777261,
@@ -36242,16 +36440,16 @@
       "HD": 15.501120767872868,
       "HON": 11.793762688899767,
       "IBM": 12.875807967389422,
-      "INTC": 134.1161661130135,
+      "INTC": 135.03355000721132,
       "JNJ": 9.898630421130038,
       "JPM": 8.315469530417092,
-      "KHC": 53.54601653308647,
+      "KHC": 55.640382550410486,
       "KO": 28.79684794905383,
       "LIN": 6.970656138249684,
       "LLY": 3.8853346922116474,
       "LMT": 0.08388970418959488,
       "LOW": 13.599623956484601,
-      "MA": 12.426776167567244,
+      "MA": 12.501809878314265,
       "MDT": 1.148071878857358,
       "MET": 51.811290059236704,
       "META": 7.4636977986866855,
@@ -36260,7 +36458,7 @@
       "NFLX": 76.27094689765352,
       "NKE": 160.370384018338,
       "NVDA": 134.658723317495,
-      "ORCL": 63.99501652352616,
+      "ORCL": 64.43365295772975,
       "PEP": 17.339683255287756,
       "PG": 16.57055257630234,
       "PM": 29.89207127641851,
@@ -36274,7 +36472,7 @@
       "T": 482.94856665816144,
       "TGT": 14.8002238118773,
       "TMO": 16.117200357393738,
-      "TMUS": 63.395404757165565,
+      "TMUS": 63.6923083743675,
       "TSLA": 217.2931900634954,
       "TXN": 26.791762620784866,
       "UNH": 19.724761468551186,
@@ -38833,6 +39031,15 @@
           "weight_pct": 0.05
         },
         "reason": "unknown action 'sell short'"
+      },
+      {
+        "date": "2026-12-29",
+        "raw": {
+          "action": "buy",
+          "ticker": "ADBE",
+          "weight_pct": 0.05
+        },
+        "reason": "no open price for ADBE"
       }
     ],
     "trades": [
@@ -48177,6 +48384,78 @@
         "shares": 12.420962514235216,
         "status": "filled",
         "ticker": "SO"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-29",
+        "fee": 0.0,
+        "price": 185.3800048828125,
+        "shares": 0.27707586807112256,
+        "status": "filled",
+        "ticker": "CHTR"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-29",
+        "fee": 0.0,
+        "price": 24.524999618530273,
+        "shares": 2.094366017324015,
+        "status": "filled",
+        "ticker": "KHC"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-29",
+        "fee": 0.0,
+        "price": 173.0,
+        "shares": 0.29690361720193187,
+        "status": "filled",
+        "ticker": "TMUS"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-29",
+        "fee": 0.0,
+        "price": 117.0999984741211,
+        "shares": 0.43863643420358944,
+        "status": "filled",
+        "ticker": "ORCL"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-29",
+        "fee": 0.0,
+        "price": 155.1999969482422,
+        "shares": 0.33095571382687433,
+        "status": "filled",
+        "ticker": "CRM"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-29",
+        "fee": 0.0,
+        "price": 684.5499877929688,
+        "shares": 0.07503371074702081,
+        "status": "filled",
+        "ticker": "MA"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-29",
+        "fee": 0.0,
+        "price": 133.3300018310547,
+        "shares": 0.3852420690807389,
+        "status": "filled",
+        "ticker": "CSCO"
+      },
+      {
+        "action": "buy",
+        "date": "2026-12-29",
+        "fee": 0.0,
+        "price": 55.9900016784668,
+        "shares": 0.9173838941978181,
+        "status": "filled",
+        "ticker": "INTC"
       }
     ]
   },
@@ -48645,6 +48924,10 @@
       },
       {
         "date": "2026-12-26",
+        "nav": 100000
+      },
+      {
+        "date": "2026-12-29",
         "nav": 100000
       }
     ],
@@ -49228,6 +49511,11 @@
       },
       {
         "date": "2026-12-26",
+        "raw": null,
+        "reason": "unparseable response: Error code: 404 - qwen/qwen-2.5-7b-instruct is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models"
+      },
+      {
+        "date": "2026-12-29",
         "raw": null,
         "reason": "unparseable response: Error code: 404 - qwen/qwen-2.5-7b-instruct is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models"
       }
